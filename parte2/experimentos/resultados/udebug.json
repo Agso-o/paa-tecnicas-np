@@ -1,0 +1,10754 @@
+{
+  "configuracao": {
+    "seed": null,
+    "limite_s": 5.0,
+    "repeticoes": 3,
+    "m_max_ingenua": 100,
+    "sistema": "Linux-6.18.62-1-lts-x86_64-with-glibc2.44"
+  },
+  "resumo": {
+    "udebug": {
+      "instancias": 302,
+      "ingenua": {
+        "ok": 0,
+        "tempo_excedido": 1,
+        "erro": 0,
+        "pulado": 301,
+        "tempo_medio_ms": null
+      },
+      "gulosa": {
+        "ok": 302,
+        "tempo_excedido": 0,
+        "erro": 0,
+        "pulado": 0,
+        "tempo_medio_ms": 2.847
+      },
+      "dp": {
+        "ok": 302,
+        "tempo_excedido": 0,
+        "erro": 0,
+        "pulado": 0,
+        "tempo_medio_ms": 4.921
+      },
+      "gulosa_nao_otima": 188,
+      "maior_excesso_gulosa": 7
+    }
+  },
+  "resultados": [
+    {
+      "id": 1,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 17718,
+      "blocos": [
+        1,
+        2,
+        8,
+        9,
+        13
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1365,
+          "tempo_ms": 3.1
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1364,
+          "tempo_ms": 4.607
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 2,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 22789,
+      "blocos": [
+        1,
+        9,
+        10,
+        16,
+        24,
+        25,
+        29,
+        37,
+        40,
+        42,
+        49
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 469,
+          "tempo_ms": 2.824
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 466,
+          "tempo_ms": 4.881
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 3,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 7572,
+      "blocos": [
+        1,
+        3,
+        12,
+        15,
+        17,
+        18,
+        24,
+        33,
+        40,
+        48,
+        52
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 150,
+          "tempo_ms": 2.909
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 146,
+          "tempo_ms": 5.236
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 4,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 10970,
+      "blocos": [
+        1,
+        2,
+        6,
+        11,
+        12,
+        15,
+        18,
+        22,
+        29,
+        37,
+        38,
+        46
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 239,
+          "tempo_ms": 3.044
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 239,
+          "tempo_ms": 4.842
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 5,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 26871,
+      "blocos": [
+        1,
+        4,
+        13,
+        18,
+        21,
+        23,
+        25,
+        29,
+        38,
+        42,
+        45,
+        54,
+        62
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 434,
+          "tempo_ms": 2.64
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 434,
+          "tempo_ms": 4.766
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 6,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 4081,
+      "blocos": [
+        1,
+        2,
+        8,
+        11,
+        15,
+        24,
+        29,
+        30,
+        36,
+        44,
+        45
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 92,
+          "tempo_ms": 2.786
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 91,
+          "tempo_ms": 4.665
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 7,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 21788,
+      "blocos": [
+        1,
+        5,
+        11,
+        15,
+        23,
+        29,
+        35,
+        44,
+        51,
+        60,
+        67,
+        74
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 298,
+          "tempo_ms": 2.836
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 295,
+          "tempo_ms": 4.797
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 8,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 18272,
+      "blocos": [
+        1,
+        4,
+        6,
+        9,
+        10,
+        13,
+        21
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 872,
+          "tempo_ms": 2.614
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 871,
+          "tempo_ms": 4.919
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 9,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 28965,
+      "blocos": [
+        1,
+        2,
+        6,
+        12,
+        15
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1931,
+          "tempo_ms": 2.635
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1931,
+          "tempo_ms": 4.993
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 10,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 28211,
+      "blocos": [
+        1,
+        7,
+        8,
+        14,
+        16,
+        20,
+        29,
+        30,
+        36,
+        44,
+        49,
+        57,
+        60,
+        61
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 463,
+          "tempo_ms": 2.828
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 463,
+          "tempo_ms": 4.939
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 11,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 9594,
+      "blocos": [
+        1,
+        5,
+        12,
+        19,
+        21,
+        23,
+        29,
+        37
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 262,
+          "tempo_ms": 2.911
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 260,
+          "tempo_ms": 4.924
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 12,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 20968,
+      "blocos": [
+        1,
+        2,
+        10,
+        13,
+        18,
+        23,
+        27
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 779,
+          "tempo_ms": 2.952
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 778,
+          "tempo_ms": 4.938
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 13,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 30413,
+      "blocos": [
+        1,
+        8,
+        12,
+        13,
+        21
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1453,
+          "tempo_ms": 2.974
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1449,
+          "tempo_ms": 4.834
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 14,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 10515,
+      "blocos": [
+        1,
+        8,
+        9,
+        16,
+        20,
+        23,
+        25,
+        31,
+        37
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 291,
+          "tempo_ms": 2.849
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 285,
+          "tempo_ms": 5.001
+        }
+      },
+      "excesso_gulosa": 6
+    },
+    {
+      "id": 15,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 13098,
+      "blocos": [
+        1,
+        5,
+        7,
+        8,
+        15,
+        19,
+        23,
+        28,
+        37,
+        39,
+        42,
+        48,
+        50,
+        51
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 257,
+          "tempo_ms": 2.894
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 257,
+          "tempo_ms": 5.087
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 16,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 24188,
+      "blocos": [
+        1,
+        2,
+        6,
+        10,
+        11,
+        20,
+        28
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 866,
+          "tempo_ms": 2.825
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 865,
+          "tempo_ms": 4.917
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 17,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 26741,
+      "blocos": [
+        1,
+        9,
+        17,
+        25,
+        34,
+        39,
+        42,
+        49,
+        52,
+        60
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 448,
+          "tempo_ms": 2.828
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 446,
+          "tempo_ms": 4.806
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 18,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 27721,
+      "blocos": [
+        1,
+        9,
+        11,
+        20,
+        21,
+        27,
+        35
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 793,
+          "tempo_ms": 2.838
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 793,
+          "tempo_ms": 4.921
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 19,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 19352,
+      "blocos": [
+        1,
+        3,
+        4,
+        11,
+        15,
+        16,
+        18,
+        27,
+        30,
+        36,
+        42,
+        43,
+        46
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 423,
+          "tempo_ms": 2.927
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 421,
+          "tempo_ms": 5.155
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 20,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 7050,
+      "blocos": [
+        1,
+        5,
+        12,
+        14,
+        16
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 442,
+          "tempo_ms": 2.852
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 441,
+          "tempo_ms": 4.944
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 21,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 15245,
+      "blocos": [
+        1,
+        5,
+        11,
+        17,
+        20,
+        28,
+        31,
+        32
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 479,
+          "tempo_ms": 2.915
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 477,
+          "tempo_ms": 4.804
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 22,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 14090,
+      "blocos": [
+        1,
+        4,
+        13,
+        14,
+        15,
+        22,
+        29,
+        30,
+        38
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 371,
+          "tempo_ms": 2.823
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 371,
+          "tempo_ms": 4.848
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 23,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 12765,
+      "blocos": [
+        1,
+        7,
+        12,
+        14,
+        15,
+        19
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 673,
+          "tempo_ms": 2.684
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 673,
+          "tempo_ms": 4.645
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 24,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 12159,
+      "blocos": [
+        1,
+        8,
+        11,
+        17,
+        19,
+        25,
+        32
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 386,
+          "tempo_ms": 2.801
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 381,
+          "tempo_ms": 4.969
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 25,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 29555,
+      "blocos": [
+        1,
+        3,
+        5,
+        9,
+        10,
+        12,
+        21,
+        24,
+        25
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1183,
+          "tempo_ms": 2.767
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1183,
+          "tempo_ms": 4.831
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 26,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 27151,
+      "blocos": [
+        1,
+        1,
+        6,
+        12,
+        21,
+        22,
+        25
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1087,
+          "tempo_ms": 2.924
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1087,
+          "tempo_ms": 4.864
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 27,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 16746,
+      "blocos": [
+        1,
+        9,
+        16,
+        21,
+        25,
+        31,
+        35,
+        39,
+        42
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 404,
+          "tempo_ms": 2.911
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 399,
+          "tempo_ms": 4.853
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 28,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 18663,
+      "blocos": [
+        1,
+        7,
+        9,
+        11,
+        20,
+        22,
+        23,
+        26,
+        35,
+        43,
+        49,
+        50,
+        51
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 371,
+          "tempo_ms": 3.085
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 366,
+          "tempo_ms": 4.793
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 29,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 18048,
+      "blocos": [
+        1,
+        3,
+        8,
+        9,
+        17,
+        25,
+        33,
+        37,
+        44,
+        51,
+        58
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 313,
+          "tempo_ms": 2.878
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 312,
+          "tempo_ms": 4.987
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 30,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 10765,
+      "blocos": [
+        1,
+        5,
+        8,
+        12,
+        18,
+        22,
+        26,
+        31,
+        40,
+        41,
+        43,
+        44,
+        46
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 235,
+          "tempo_ms": 2.68
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 235,
+          "tempo_ms": 4.884
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 31,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 13746,
+      "blocos": [
+        1,
+        5,
+        12,
+        17,
+        23,
+        25,
+        26,
+        34,
+        42,
+        50,
+        53
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 262,
+          "tempo_ms": 2.976
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 260,
+          "tempo_ms": 5.156
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 32,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 24423,
+      "blocos": [
+        1,
+        5,
+        11,
+        13,
+        17,
+        18,
+        22
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1113,
+          "tempo_ms": 2.732
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1111,
+          "tempo_ms": 5.032
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 33,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 29057,
+      "blocos": [
+        1,
+        6,
+        15,
+        19,
+        25,
+        26,
+        32,
+        39,
+        44,
+        48,
+        53,
+        57
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 510,
+          "tempo_ms": 2.838
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 510,
+          "tempo_ms": 4.845
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 34,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 18459,
+      "blocos": [
+        1,
+        2,
+        11,
+        14,
+        23,
+        26,
+        35
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 528,
+          "tempo_ms": 2.771
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 528,
+          "tempo_ms": 4.709
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 35,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 4909,
+      "blocos": [
+        1,
+        5,
+        10,
+        13,
+        15,
+        24,
+        27,
+        29,
+        33,
+        39
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 127,
+          "tempo_ms": 2.917
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 127,
+          "tempo_ms": 5.041
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 36,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 24390,
+      "blocos": [
+        1,
+        3,
+        9,
+        11,
+        17,
+        25,
+        29,
+        33
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 740,
+          "tempo_ms": 2.678
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 740,
+          "tempo_ms": 5.099
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 37,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 19369,
+      "blocos": [
+        1,
+        2,
+        8,
+        14,
+        16,
+        23,
+        28,
+        30,
+        34,
+        38,
+        45,
+        54,
+        55,
+        56
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 348,
+          "tempo_ms": 2.884
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 346,
+          "tempo_ms": 4.965
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 38,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 23665,
+      "blocos": [
+        1,
+        4,
+        6,
+        13,
+        22,
+        30,
+        32,
+        40,
+        49,
+        56,
+        60,
+        66
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 361,
+          "tempo_ms": 2.478
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 359,
+          "tempo_ms": 4.901
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 39,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 2345,
+      "blocos": [
+        1,
+        3,
+        4,
+        5,
+        11,
+        12,
+        15
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 157,
+          "tempo_ms": 2.875
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 157,
+          "tempo_ms": 5.088
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 40,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 19011,
+      "blocos": [
+        1,
+        8,
+        16,
+        23,
+        24,
+        33,
+        42,
+        47,
+        55,
+        60,
+        69,
+        78
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 246,
+          "tempo_ms": 2.742
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 245,
+          "tempo_ms": 4.9
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 41,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 21853,
+      "blocos": [
+        1,
+        3,
+        8,
+        9,
+        16,
+        18,
+        20,
+        26,
+        29,
+        34
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 646,
+          "tempo_ms": 2.62
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 644,
+          "tempo_ms": 4.956
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 42,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 18013,
+      "blocos": [
+        1,
+        1,
+        9,
+        17,
+        20,
+        26,
+        27,
+        35,
+        39,
+        47,
+        48,
+        53,
+        56,
+        63
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 288,
+          "tempo_ms": 3.013
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 287,
+          "tempo_ms": 5.049
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 43,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 16858,
+      "blocos": [
+        1,
+        2,
+        7,
+        15,
+        18,
+        22
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 769,
+          "tempo_ms": 3.029
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 767,
+          "tempo_ms": 5.102
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 44,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 29000,
+      "blocos": [
+        1,
+        8,
+        12,
+        19,
+        24,
+        29,
+        32,
+        34,
+        42,
+        44,
+        52,
+        59,
+        68
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 427,
+          "tempo_ms": 2.979
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 427,
+          "tempo_ms": 5.019
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 45,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 15983,
+      "blocos": [
+        1,
+        9,
+        10,
+        12,
+        16,
+        24,
+        33,
+        34,
+        41,
+        48
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 339,
+          "tempo_ms": 2.765
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 334,
+          "tempo_ms": 4.813
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 46,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 9888,
+      "blocos": [
+        1,
+        5,
+        10,
+        13,
+        15,
+        20,
+        23,
+        29,
+        32,
+        34,
+        38
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 264,
+          "tempo_ms": 2.969
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 261,
+          "tempo_ms": 4.665
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 47,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 12420,
+      "blocos": [
+        1,
+        7,
+        16,
+        22,
+        30,
+        38,
+        39,
+        41,
+        48,
+        50,
+        57,
+        66,
+        74
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 173,
+          "tempo_ms": 2.969
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 169,
+          "tempo_ms": 4.899
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 48,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 17753,
+      "blocos": [
+        1,
+        9,
+        12,
+        15,
+        18,
+        26,
+        28,
+        32,
+        33
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 538,
+          "tempo_ms": 2.803
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 538,
+          "tempo_ms": 4.777
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 49,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 30558,
+      "blocos": [
+        1,
+        8,
+        12,
+        18,
+        25,
+        27,
+        29,
+        35,
+        38
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 810,
+          "tempo_ms": 2.782
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 805,
+          "tempo_ms": 4.953
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 50,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 29436,
+      "blocos": [
+        1,
+        6,
+        15,
+        23,
+        24,
+        30
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 982,
+          "tempo_ms": 2.537
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 982,
+          "tempo_ms": 4.886
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 51,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 12566,
+      "blocos": [
+        1,
+        4,
+        12,
+        13,
+        22,
+        24,
+        29,
+        32,
+        36,
+        43,
+        46
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 275,
+          "tempo_ms": 2.873
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 274,
+          "tempo_ms": 4.853
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 52,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 27094,
+      "blocos": [
+        1,
+        4,
+        11,
+        15,
+        20,
+        21,
+        24,
+        27,
+        36,
+        44
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 620,
+          "tempo_ms": 2.807
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 617,
+          "tempo_ms": 4.914
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 53,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 23315,
+      "blocos": [
+        1,
+        6,
+        7,
+        9,
+        12,
+        18
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1300,
+          "tempo_ms": 2.693
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1297,
+          "tempo_ms": 4.743
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 54,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 23834,
+      "blocos": [
+        1,
+        8,
+        12,
+        18,
+        21,
+        26,
+        29,
+        35,
+        42,
+        48,
+        52,
+        55,
+        59,
+        61
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 393,
+          "tempo_ms": 2.988
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 391,
+          "tempo_ms": 4.923
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 55,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 28107,
+      "blocos": [
+        1,
+        3,
+        10,
+        14,
+        16
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1758,
+          "tempo_ms": 2.916
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1758,
+          "tempo_ms": 4.835
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 56,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 24067,
+      "blocos": [
+        1,
+        9,
+        16,
+        22,
+        23
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1047,
+          "tempo_ms": 2.851
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1047,
+          "tempo_ms": 5.008
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 57,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 13026,
+      "blocos": [
+        1,
+        5,
+        10,
+        15,
+        20,
+        29,
+        38,
+        39,
+        40,
+        46,
+        47
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 280,
+          "tempo_ms": 3.048
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 278,
+          "tempo_ms": 5.12
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 58,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 25268,
+      "blocos": [
+        1,
+        9,
+        15,
+        19,
+        21,
+        25
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1014,
+          "tempo_ms": 2.974
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1012,
+          "tempo_ms": 4.964
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 59,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 30349,
+      "blocos": [
+        1,
+        6,
+        11,
+        13,
+        18,
+        21,
+        27,
+        28,
+        32,
+        37,
+        39
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 780,
+          "tempo_ms": 2.931
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 779,
+          "tempo_ms": 4.803
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 60,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 2588,
+      "blocos": [
+        1,
+        9,
+        14,
+        19,
+        20,
+        26,
+        28,
+        30,
+        33,
+        35,
+        42,
+        49,
+        57
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 49,
+          "tempo_ms": 2.898
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 47,
+          "tempo_ms": 5.002
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 61,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 8599,
+      "blocos": [
+        1,
+        5,
+        6,
+        7,
+        12,
+        19
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 457,
+          "tempo_ms": 2.903
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 454,
+          "tempo_ms": 4.787
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 62,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 27899,
+      "blocos": [
+        1,
+        1,
+        10,
+        12,
+        15,
+        24,
+        28,
+        35,
+        43,
+        45,
+        50,
+        54,
+        58
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 482,
+          "tempo_ms": 2.894
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 482,
+          "tempo_ms": 4.969
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 63,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 30567,
+      "blocos": [
+        1,
+        6,
+        11,
+        15,
+        16,
+        20
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1530,
+          "tempo_ms": 2.857
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1529,
+          "tempo_ms": 4.99
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 64,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 3925,
+      "blocos": [
+        1,
+        2,
+        10,
+        17,
+        24,
+        33,
+        40,
+        45,
+        54,
+        60,
+        67,
+        72,
+        75
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 54,
+          "tempo_ms": 2.856
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 53,
+          "tempo_ms": 4.8
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 65,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 17123,
+      "blocos": [
+        1,
+        9,
+        17,
+        18,
+        20,
+        27,
+        28,
+        31,
+        37,
+        44
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 396,
+          "tempo_ms": 2.775
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 390,
+          "tempo_ms": 4.863
+        }
+      },
+      "excesso_gulosa": 6
+    },
+    {
+      "id": 66,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 31307,
+      "blocos": [
+        1,
+        5,
+        8,
+        16,
+        21
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1492,
+          "tempo_ms": 2.836
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1492,
+          "tempo_ms": 4.689
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 67,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 23460,
+      "blocos": [
+        1,
+        9,
+        14,
+        21,
+        27,
+        30,
+        31,
+        35,
+        41,
+        46
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 510,
+          "tempo_ms": 2.879
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 510,
+          "tempo_ms": 4.917
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 68,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 12256,
+      "blocos": [
+        1,
+        4,
+        7,
+        8,
+        10,
+        18
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 684,
+          "tempo_ms": 2.893
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 682,
+          "tempo_ms": 5.0
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 69,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 20727,
+      "blocos": [
+        1,
+        6,
+        15,
+        18,
+        26,
+        32,
+        34,
+        40
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 520,
+          "tempo_ms": 2.995
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 519,
+          "tempo_ms": 4.627
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 70,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 32540,
+      "blocos": [
+        1,
+        2,
+        7,
+        14,
+        18,
+        20,
+        26
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1252,
+          "tempo_ms": 2.758
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1252,
+          "tempo_ms": 4.849
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 71,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 23976,
+      "blocos": [
+        1,
+        4,
+        7,
+        14,
+        15,
+        19,
+        21,
+        29,
+        32,
+        39,
+        40,
+        41
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 585,
+          "tempo_ms": 2.696
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 585,
+          "tempo_ms": 4.87
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 72,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 7797,
+      "blocos": [
+        1,
+        4,
+        12,
+        15,
+        19,
+        27,
+        29,
+        35,
+        43,
+        44,
+        50,
+        52,
+        56
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 141,
+          "tempo_ms": 2.668
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 140,
+          "tempo_ms": 4.931
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 73,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 21991,
+      "blocos": [
+        1,
+        1,
+        10,
+        14,
+        16,
+        19,
+        25,
+        32,
+        40,
+        44,
+        52,
+        60
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 373,
+          "tempo_ms": 2.918
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 368,
+          "tempo_ms": 4.957
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 74,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 1788,
+      "blocos": [
+        1,
+        7,
+        15,
+        21,
+        28,
+        33,
+        40,
+        48
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 43,
+          "tempo_ms": 2.877
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 38,
+          "tempo_ms": 4.716
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 75,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 31578,
+      "blocos": [
+        1,
+        5,
+        9,
+        11,
+        12
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 2633,
+          "tempo_ms": 2.828
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 2632,
+          "tempo_ms": 5.001
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 76,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 12565,
+      "blocos": [
+        1,
+        4,
+        6,
+        11,
+        17,
+        23,
+        29,
+        32,
+        35
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 359,
+          "tempo_ms": 2.608
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 359,
+          "tempo_ms": 4.819
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 77,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 4530,
+      "blocos": [
+        1,
+        2,
+        3,
+        10,
+        19
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 241,
+          "tempo_ms": 2.95
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 241,
+          "tempo_ms": 5.057
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 78,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 15449,
+      "blocos": [
+        1,
+        3,
+        7,
+        9,
+        17,
+        18,
+        23,
+        28,
+        33,
+        38,
+        47,
+        54
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 289,
+          "tempo_ms": 2.92
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 287,
+          "tempo_ms": 5.139
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 79,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 25623,
+      "blocos": [
+        1,
+        7,
+        11,
+        18,
+        19
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1349,
+          "tempo_ms": 2.928
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1349,
+          "tempo_ms": 4.775
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 80,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 10688,
+      "blocos": [
+        1,
+        3,
+        8,
+        12,
+        16,
+        22,
+        23,
+        30,
+        34,
+        42,
+        50,
+        59,
+        66
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 163,
+          "tempo_ms": 2.863
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 163,
+          "tempo_ms": 5.043
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 81,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 13843,
+      "blocos": [
+        1,
+        9,
+        17,
+        18,
+        20,
+        22,
+        23,
+        25,
+        27,
+        32,
+        35,
+        41
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 339,
+          "tempo_ms": 3.001
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 338,
+          "tempo_ms": 4.772
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 82,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 2186,
+      "blocos": [
+        1,
+        1,
+        4,
+        8,
+        9,
+        16,
+        22,
+        29
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 78,
+          "tempo_ms": 3.002
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 77,
+          "tempo_ms": 5.038
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 83,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 22749,
+      "blocos": [
+        1,
+        1,
+        6,
+        11,
+        16,
+        18,
+        26,
+        34,
+        43,
+        51,
+        52,
+        56,
+        64,
+        71
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 324,
+          "tempo_ms": 3.042
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 321,
+          "tempo_ms": 4.982
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 84,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 25626,
+      "blocos": [
+        1,
+        2,
+        6,
+        11,
+        18,
+        24,
+        33,
+        38,
+        40,
+        44,
+        51,
+        56,
+        58,
+        59
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 436,
+          "tempo_ms": 2.69
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 435,
+          "tempo_ms": 5.127
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 85,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 19723,
+      "blocos": [
+        1,
+        3,
+        5,
+        13,
+        19
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1039,
+          "tempo_ms": 2.757
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1039,
+          "tempo_ms": 4.828
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 86,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 13726,
+      "blocos": [
+        1,
+        8,
+        17,
+        26,
+        27,
+        36,
+        44,
+        51,
+        54,
+        55,
+        62,
+        68,
+        70,
+        79
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 178,
+          "tempo_ms": 2.963
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 174,
+          "tempo_ms": 5.176
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 87,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 29576,
+      "blocos": [
+        1,
+        9,
+        16,
+        25,
+        26,
+        32,
+        40,
+        44,
+        48,
+        50,
+        52,
+        55,
+        64,
+        67
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 445,
+          "tempo_ms": 2.876
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 442,
+          "tempo_ms": 4.898
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 88,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 22940,
+      "blocos": [
+        1,
+        9,
+        10,
+        11,
+        14,
+        16,
+        20,
+        22,
+        28
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 827,
+          "tempo_ms": 2.839
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 820,
+          "tempo_ms": 4.896
+        }
+      },
+      "excesso_gulosa": 7
+    },
+    {
+      "id": 89,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 20005,
+      "blocos": [
+        1,
+        9,
+        15,
+        16,
+        18,
+        27,
+        34,
+        43
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 467,
+          "tempo_ms": 2.858
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 467,
+          "tempo_ms": 4.674
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 90,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 501,
+      "blocos": [
+        1,
+        5,
+        9,
+        18,
+        25,
+        33,
+        34,
+        37
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 16,
+          "tempo_ms": 2.867
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 14,
+          "tempo_ms": 5.059
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 91,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 7934,
+      "blocos": [
+        1,
+        8,
+        16,
+        23,
+        27,
+        29,
+        30,
+        35,
+        37,
+        38,
+        43,
+        51,
+        57,
+        64
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 129,
+          "tempo_ms": 2.995
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 125,
+          "tempo_ms": 5.12
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 92,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 8831,
+      "blocos": [
+        1,
+        3,
+        7,
+        9,
+        18,
+        26,
+        28,
+        29,
+        35
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 255,
+          "tempo_ms": 2.943
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 253,
+          "tempo_ms": 5.029
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 93,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 19579,
+      "blocos": [
+        1,
+        5,
+        14,
+        18,
+        24,
+        31,
+        38,
+        45,
+        53,
+        58,
+        64
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 307,
+          "tempo_ms": 2.986
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 307,
+          "tempo_ms": 5.052
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 94,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 16754,
+      "blocos": [
+        1,
+        7,
+        15,
+        23,
+        28,
+        37,
+        44,
+        50,
+        53,
+        62
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 272,
+          "tempo_ms": 2.545
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 271,
+          "tempo_ms": 5.006
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 95,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 13129,
+      "blocos": [
+        1,
+        4,
+        6,
+        10,
+        16,
+        18,
+        19,
+        23,
+        30,
+        31,
+        39
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 339,
+          "tempo_ms": 2.829
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 338,
+          "tempo_ms": 4.813
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 96,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 16192,
+      "blocos": [
+        1,
+        6,
+        8,
+        13,
+        18,
+        24,
+        30,
+        37,
+        44,
+        48
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 341,
+          "tempo_ms": 2.847
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 338,
+          "tempo_ms": 4.893
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 97,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 10466,
+      "blocos": [
+        1,
+        2,
+        6,
+        10,
+        16,
+        20,
+        29,
+        33,
+        37
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 285,
+          "tempo_ms": 2.706
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 284,
+          "tempo_ms": 5.023
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 98,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 22514,
+      "blocos": [
+        1,
+        6,
+        15,
+        18,
+        21,
+        24,
+        25,
+        34
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 663,
+          "tempo_ms": 2.703
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 663,
+          "tempo_ms": 4.867
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 99,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 26941,
+      "blocos": [
+        1,
+        3,
+        10,
+        18,
+        25
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1080,
+          "tempo_ms": 2.61
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1080,
+          "tempo_ms": 4.704
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 100,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 26446,
+      "blocos": [
+        1,
+        5,
+        7,
+        9,
+        13,
+        19,
+        24,
+        27,
+        33,
+        40,
+        49,
+        53,
+        54,
+        61
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 434,
+          "tempo_ms": 2.833
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 434,
+          "tempo_ms": 4.999
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 101,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 7154,
+      "blocos": [
+        1,
+        4,
+        13,
+        22,
+        28,
+        33,
+        42,
+        47
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 156,
+          "tempo_ms": 2.783
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 154,
+          "tempo_ms": 4.665
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 102,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 23307,
+      "blocos": [
+        1,
+        4,
+        7,
+        9,
+        11,
+        12,
+        15,
+        19,
+        27
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 866,
+          "tempo_ms": 2.85
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 865,
+          "tempo_ms": 4.777
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 103,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 13365,
+      "blocos": [
+        1,
+        3,
+        9,
+        12,
+        20,
+        27,
+        34,
+        36,
+        37,
+        40,
+        43,
+        50
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 269,
+          "tempo_ms": 2.926
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 268,
+          "tempo_ms": 4.916
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 104,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 9544,
+      "blocos": [
+        1,
+        8,
+        13,
+        14,
+        23,
+        26
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 369,
+          "tempo_ms": 2.961
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 368,
+          "tempo_ms": 4.892
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 105,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 4577,
+      "blocos": [
+        1,
+        9,
+        15,
+        23,
+        32,
+        36,
+        44,
+        45,
+        49,
+        51
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 92,
+          "tempo_ms": 2.651
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 90,
+          "tempo_ms": 4.742
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 106,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 23146,
+      "blocos": [
+        1,
+        6,
+        14,
+        18,
+        24
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 969,
+          "tempo_ms": 2.927
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 966,
+          "tempo_ms": 4.635
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 107,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 6053,
+      "blocos": [
+        1,
+        3,
+        4,
+        13,
+        20,
+        26,
+        30
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 203,
+          "tempo_ms": 2.684
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 203,
+          "tempo_ms": 4.812
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 108,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 23842,
+      "blocos": [
+        1,
+        2,
+        6,
+        14,
+        23,
+        25,
+        26,
+        28,
+        37,
+        43,
+        52,
+        55,
+        59,
+        62
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 386,
+          "tempo_ms": 2.657
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 385,
+          "tempo_ms": 4.979
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 109,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 18709,
+      "blocos": [
+        1,
+        4,
+        10,
+        15,
+        17,
+        19
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 988,
+          "tempo_ms": 2.948
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 985,
+          "tempo_ms": 5.059
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 110,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 7889,
+      "blocos": [
+        1,
+        4,
+        11,
+        18,
+        21,
+        30,
+        31,
+        32,
+        37,
+        38,
+        42,
+        50,
+        54
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 148,
+          "tempo_ms": 2.598
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 147,
+          "tempo_ms": 5.104
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 111,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 25643,
+      "blocos": [
+        1,
+        1,
+        2,
+        5,
+        12,
+        14,
+        22,
+        27,
+        32,
+        33
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 778,
+          "tempo_ms": 2.862
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 778,
+          "tempo_ms": 4.939
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 112,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 26784,
+      "blocos": [
+        1,
+        6,
+        10,
+        18,
+        20,
+        21
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1279,
+          "tempo_ms": 2.841
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1276,
+          "tempo_ms": 4.861
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 113,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 32025,
+      "blocos": [
+        1,
+        8,
+        9,
+        16,
+        25,
+        27,
+        29,
+        37,
+        40,
+        47
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 684,
+          "tempo_ms": 2.591
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 682,
+          "tempo_ms": 4.924
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 114,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 27838,
+      "blocos": [
+        1,
+        8,
+        12,
+        13,
+        15,
+        17,
+        18,
+        19,
+        21,
+        28,
+        34,
+        35,
+        40
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 699,
+          "tempo_ms": 2.82
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 697,
+          "tempo_ms": 4.942
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 115,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 17396,
+      "blocos": [
+        1,
+        5,
+        10,
+        16,
+        17,
+        25,
+        30,
+        31,
+        34,
+        42,
+        48,
+        49,
+        56
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 313,
+          "tempo_ms": 2.615
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 312,
+          "tempo_ms": 5.052
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 116,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 21597,
+      "blocos": [
+        1,
+        8,
+        17,
+        21,
+        29,
+        31,
+        34
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 642,
+          "tempo_ms": 2.851
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 636,
+          "tempo_ms": 4.835
+        }
+      },
+      "excesso_gulosa": 6
+    },
+    {
+      "id": 117,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 20301,
+      "blocos": [
+        1,
+        1,
+        10,
+        15,
+        21,
+        22,
+        25,
+        31,
+        38,
+        43,
+        51
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 401,
+          "tempo_ms": 2.892
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 399,
+          "tempo_ms": 4.816
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 118,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 851,
+      "blocos": [
+        1,
+        6,
+        10,
+        14,
+        17,
+        19,
+        25,
+        31,
+        34,
+        42,
+        48,
+        53,
+        62
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 17,
+          "tempo_ms": 2.852
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 15,
+          "tempo_ms": 4.964
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 119,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 20250,
+      "blocos": [
+        1,
+        2,
+        5,
+        13,
+        20,
+        22,
+        27,
+        33,
+        42,
+        43
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 473,
+          "tempo_ms": 2.66
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 471,
+          "tempo_ms": 5.021
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 120,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 14898,
+      "blocos": [
+        1,
+        6,
+        11,
+        16,
+        22,
+        25,
+        31,
+        40,
+        46,
+        55
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 273,
+          "tempo_ms": 2.846
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 272,
+          "tempo_ms": 5.004
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 121,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 26168,
+      "blocos": [
+        1,
+        1,
+        4,
+        7,
+        16,
+        21,
+        24,
+        30
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 874,
+          "tempo_ms": 3.002
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 874,
+          "tempo_ms": 4.701
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 122,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 26136,
+      "blocos": [
+        1,
+        3,
+        9,
+        11,
+        15,
+        22,
+        25,
+        28,
+        33,
+        38,
+        39,
+        40,
+        49
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 536,
+          "tempo_ms": 2.581
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 534,
+          "tempo_ms": 4.845
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 123,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 29360,
+      "blocos": [
+        1,
+        7,
+        13,
+        22,
+        25,
+        32,
+        35
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 844,
+          "tempo_ms": 2.865
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 840,
+          "tempo_ms": 4.746
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 124,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 25478,
+      "blocos": [
+        1,
+        7,
+        12,
+        14,
+        21,
+        27,
+        31,
+        34,
+        40,
+        48,
+        49,
+        54,
+        55,
+        60
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 429,
+          "tempo_ms": 2.824
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 425,
+          "tempo_ms": 5.053
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 125,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 8487,
+      "blocos": [
+        1,
+        2,
+        11,
+        16,
+        20,
+        21,
+        24,
+        33,
+        36
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 238,
+          "tempo_ms": 2.785
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 236,
+          "tempo_ms": 4.835
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 126,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 5099,
+      "blocos": [
+        1,
+        7,
+        9,
+        12,
+        16,
+        19,
+        23,
+        26,
+        32,
+        37,
+        43,
+        45
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 116,
+          "tempo_ms": 3.026
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 114,
+          "tempo_ms": 4.823
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 127,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 20806,
+      "blocos": [
+        1,
+        2,
+        4,
+        6,
+        14,
+        17
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1225,
+          "tempo_ms": 2.913
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1225,
+          "tempo_ms": 4.834
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 128,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 26637,
+      "blocos": [
+        1,
+        9,
+        15,
+        20,
+        23,
+        31,
+        38,
+        43,
+        44,
+        51,
+        54
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 494,
+          "tempo_ms": 2.667
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 494,
+          "tempo_ms": 4.98
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 129,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 21051,
+      "blocos": [
+        1,
+        9,
+        12,
+        17,
+        22,
+        29,
+        33,
+        41
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 515,
+          "tempo_ms": 2.897
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 515,
+          "tempo_ms": 5.062
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 130,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 18813,
+      "blocos": [
+        1,
+        4,
+        6,
+        7,
+        8,
+        11,
+        15,
+        24
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 785,
+          "tempo_ms": 2.646
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 785,
+          "tempo_ms": 4.882
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 131,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 24530,
+      "blocos": [
+        1,
+        2,
+        6,
+        12,
+        20,
+        21,
+        24,
+        33,
+        41,
+        45,
+        47,
+        52,
+        55
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 446,
+          "tempo_ms": 2.932
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 446,
+          "tempo_ms": 4.964
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 132,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 23711,
+      "blocos": [
+        1,
+        7,
+        13,
+        19,
+        22,
+        29,
+        31,
+        40
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 593,
+          "tempo_ms": 2.921
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 593,
+          "tempo_ms": 4.991
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 133,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 3402,
+      "blocos": [
+        1,
+        7,
+        11,
+        14,
+        22,
+        27,
+        34,
+        41,
+        48
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 72,
+          "tempo_ms": 2.895
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 72,
+          "tempo_ms": 5.161
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 134,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 3177,
+      "blocos": [
+        1,
+        1,
+        2,
+        8,
+        13,
+        14,
+        17,
+        26
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 125,
+          "tempo_ms": 2.845
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 123,
+          "tempo_ms": 4.907
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 135,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 6320,
+      "blocos": [
+        1,
+        9,
+        10,
+        15,
+        20,
+        28,
+        37,
+        46
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 141,
+          "tempo_ms": 3.038
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 139,
+          "tempo_ms": 4.822
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 136,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 4583,
+      "blocos": [
+        1,
+        6,
+        7,
+        10,
+        17,
+        22
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 209,
+          "tempo_ms": 3.037
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 209,
+          "tempo_ms": 5.02
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 137,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 18753,
+      "blocos": [
+        1,
+        6,
+        10,
+        14,
+        21,
+        23,
+        25,
+        34,
+        40,
+        48
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 394,
+          "tempo_ms": 2.723
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 392,
+          "tempo_ms": 5.006
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 138,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 30307,
+      "blocos": [
+        1,
+        3,
+        4,
+        7,
+        14,
+        19,
+        27,
+        33,
+        38,
+        47,
+        52,
+        59,
+        62
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 490,
+          "tempo_ms": 2.846
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 490,
+          "tempo_ms": 4.944
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 139,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 19298,
+      "blocos": [
+        1,
+        6,
+        14,
+        23,
+        32,
+        35,
+        44,
+        53,
+        58,
+        67,
+        72
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 270,
+          "tempo_ms": 3.134
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 269,
+          "tempo_ms": 5.08
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 140,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 6552,
+      "blocos": [
+        1,
+        1,
+        8,
+        13,
+        17,
+        20,
+        23,
+        28,
+        35,
+        43,
+        48,
+        53,
+        61,
+        64
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 104,
+          "tempo_ms": 2.807
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 103,
+          "tempo_ms": 5.092
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 141,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 16268,
+      "blocos": [
+        1,
+        1,
+        6,
+        15,
+        20,
+        21,
+        27,
+        29,
+        31,
+        32,
+        33
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 493,
+          "tempo_ms": 2.824
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 493,
+          "tempo_ms": 4.905
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 142,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 10523,
+      "blocos": [
+        1,
+        7,
+        15,
+        19,
+        28,
+        29,
+        36,
+        43,
+        47,
+        49,
+        57,
+        66
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 160,
+          "tempo_ms": 2.794
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 160,
+          "tempo_ms": 4.85
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 143,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 1121,
+      "blocos": [
+        1,
+        4,
+        6,
+        14,
+        17,
+        25,
+        33,
+        42
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 28,
+          "tempo_ms": 2.698
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 28,
+          "tempo_ms": 4.72
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 144,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 25049,
+      "blocos": [
+        1,
+        2,
+        3,
+        9,
+        16,
+        21,
+        25,
+        28
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 896,
+          "tempo_ms": 2.555
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 896,
+          "tempo_ms": 4.881
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 145,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 31193,
+      "blocos": [
+        1,
+        9,
+        11,
+        20,
+        24
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1306,
+          "tempo_ms": 2.966
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1301,
+          "tempo_ms": 4.856
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 146,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 11338,
+      "blocos": [
+        1,
+        5,
+        7,
+        12,
+        20,
+        24,
+        32,
+        37,
+        40,
+        49,
+        53,
+        58,
+        62
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 184,
+          "tempo_ms": 2.629
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 183,
+          "tempo_ms": 5.019
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 147,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 19634,
+      "blocos": [
+        1,
+        9,
+        17,
+        20,
+        28,
+        34
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 585,
+          "tempo_ms": 2.918
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 578,
+          "tempo_ms": 4.883
+        }
+      },
+      "excesso_gulosa": 7
+    },
+    {
+      "id": 148,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 8693,
+      "blocos": [
+        1,
+        6,
+        9,
+        10,
+        17,
+        24,
+        27,
+        33
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 268,
+          "tempo_ms": 2.737
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 265,
+          "tempo_ms": 4.827
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 149,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 21009,
+      "blocos": [
+        1,
+        5,
+        6,
+        10,
+        17,
+        23,
+        29,
+        35,
+        42,
+        50,
+        52,
+        60,
+        64,
+        67
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 317,
+          "tempo_ms": 2.887
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 314,
+          "tempo_ms": 5.019
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 150,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 24922,
+      "blocos": [
+        1,
+        8,
+        12,
+        21,
+        26,
+        33,
+        38,
+        45
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 558,
+          "tempo_ms": 2.954
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 556,
+          "tempo_ms": 5.014
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 151,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 6727,
+      "blocos": [
+        1,
+        1,
+        7,
+        16,
+        24,
+        32,
+        40,
+        41,
+        49,
+        51,
+        58,
+        64,
+        71,
+        78
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 90,
+          "tempo_ms": 2.711
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 87,
+          "tempo_ms": 5.03
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 152,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 31399,
+      "blocos": [
+        1,
+        9,
+        17,
+        19,
+        20,
+        28,
+        29,
+        30,
+        36,
+        41,
+        42,
+        47
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 671,
+          "tempo_ms": 2.678
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 669,
+          "tempo_ms": 4.642
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 153,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 13890,
+      "blocos": [
+        1,
+        6,
+        10,
+        19,
+        25,
+        26
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 535,
+          "tempo_ms": 2.826
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 535,
+          "tempo_ms": 4.663
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 154,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 8275,
+      "blocos": [
+        1,
+        9,
+        10,
+        18,
+        20,
+        21
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 395,
+          "tempo_ms": 2.891
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 395,
+          "tempo_ms": 5.042
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 155,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 6903,
+      "blocos": [
+        1,
+        7,
+        12,
+        13,
+        14,
+        16,
+        19,
+        28,
+        36,
+        37,
+        39,
+        41,
+        45,
+        50
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 141,
+          "tempo_ms": 2.815
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 139,
+          "tempo_ms": 5.051
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 156,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 20893,
+      "blocos": [
+        1,
+        8,
+        13,
+        16,
+        19
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1104,
+          "tempo_ms": 2.897
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1101,
+          "tempo_ms": 4.935
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 157,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 32640,
+      "blocos": [
+        1,
+        9,
+        17,
+        20,
+        21,
+        23,
+        28
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1166,
+          "tempo_ms": 2.767
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1166,
+          "tempo_ms": 5.004
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 158,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 8461,
+      "blocos": [
+        1,
+        8,
+        13,
+        14,
+        17,
+        23,
+        32,
+        36,
+        39,
+        45,
+        46,
+        53,
+        59,
+        60
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 142,
+          "tempo_ms": 2.679
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 142,
+          "tempo_ms": 4.843
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 159,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 30687,
+      "blocos": [
+        1,
+        8,
+        13,
+        21,
+        29,
+        34,
+        37,
+        43,
+        52,
+        58,
+        63,
+        67
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 459,
+          "tempo_ms": 2.938
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 459,
+          "tempo_ms": 4.88
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 160,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 13812,
+      "blocos": [
+        1,
+        2,
+        4,
+        6,
+        10,
+        14,
+        21,
+        22,
+        29,
+        36,
+        42,
+        45,
+        53,
+        56
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 247,
+          "tempo_ms": 3.014
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 247,
+          "tempo_ms": 5.193
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 161,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 27992,
+      "blocos": [
+        1,
+        2,
+        9,
+        12,
+        14,
+        22,
+        30,
+        39,
+        40,
+        44,
+        48,
+        49,
+        50
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 561,
+          "tempo_ms": 2.846
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 560,
+          "tempo_ms": 4.955
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 162,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 17251,
+      "blocos": [
+        1,
+        1,
+        8,
+        9,
+        13,
+        22,
+        29,
+        37,
+        46,
+        48,
+        51,
+        56,
+        61,
+        64
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 276,
+          "tempo_ms": 2.634
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 270,
+          "tempo_ms": 4.969
+        }
+      },
+      "excesso_gulosa": 6
+    },
+    {
+      "id": 163,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 956,
+      "blocos": [
+        1,
+        5,
+        13,
+        20,
+        26,
+        29,
+        36,
+        37,
+        44,
+        50,
+        54,
+        62
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 16,
+          "tempo_ms": 2.879
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 16,
+          "tempo_ms": 4.971
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 164,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 551,
+      "blocos": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 92,
+          "tempo_ms": 2.676
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 92,
+          "tempo_ms": 4.823
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 165,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 24513,
+      "blocos": [
+        1,
+        6,
+        10,
+        16,
+        20,
+        22,
+        23,
+        25,
+        30,
+        35,
+        42,
+        50,
+        54
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 455,
+          "tempo_ms": 2.744
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 455,
+          "tempo_ms": 5.025
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 166,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 10825,
+      "blocos": [
+        1,
+        9,
+        11,
+        19,
+        24,
+        25,
+        34,
+        36,
+        42,
+        50,
+        56,
+        59,
+        68
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 162,
+          "tempo_ms": 2.623
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 160,
+          "tempo_ms": 4.989
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 167,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 9783,
+      "blocos": [
+        1,
+        7,
+        12,
+        16,
+        25
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 393,
+          "tempo_ms": 2.82
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 393,
+          "tempo_ms": 5.119
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 168,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 31204,
+      "blocos": [
+        1,
+        6,
+        13,
+        22,
+        30,
+        39,
+        46,
+        54,
+        63,
+        70,
+        76,
+        85,
+        88,
+        95
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 334,
+          "tempo_ms": 2.921
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 329,
+          "tempo_ms": 5.1
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 169,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 24014,
+      "blocos": [
+        1,
+        6,
+        7,
+        11,
+        14
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1719,
+          "tempo_ms": 2.96
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1716,
+          "tempo_ms": 4.929
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 170,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 23649,
+      "blocos": [
+        1,
+        2,
+        9,
+        10,
+        19,
+        22,
+        25,
+        30,
+        39,
+        48
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 495,
+          "tempo_ms": 2.965
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 494,
+          "tempo_ms": 4.952
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 171,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 15462,
+      "blocos": [
+        1,
+        8,
+        10,
+        12,
+        20,
+        22,
+        30
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 516,
+          "tempo_ms": 2.969
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 516,
+          "tempo_ms": 4.824
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 172,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 21180,
+      "blocos": [
+        1,
+        7,
+        14,
+        15,
+        18,
+        24,
+        27
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 790,
+          "tempo_ms": 2.774
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 785,
+          "tempo_ms": 4.761
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 173,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 20428,
+      "blocos": [
+        1,
+        7,
+        10,
+        18,
+        20
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1023,
+          "tempo_ms": 2.827
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1022,
+          "tempo_ms": 4.885
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 174,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 6842,
+      "blocos": [
+        1,
+        3,
+        8,
+        10,
+        14,
+        21,
+        27,
+        30,
+        38,
+        46,
+        52,
+        58,
+        66
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 106,
+          "tempo_ms": 2.787
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 104,
+          "tempo_ms": 4.973
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 175,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 16109,
+      "blocos": [
+        1,
+        6,
+        15,
+        17,
+        21,
+        22,
+        25,
+        30,
+        37,
+        44,
+        48,
+        53
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 306,
+          "tempo_ms": 2.85
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 305,
+          "tempo_ms": 4.93
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 176,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 4305,
+      "blocos": [
+        1,
+        9,
+        12,
+        19,
+        28,
+        35,
+        44,
+        50,
+        51,
+        54
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 84,
+          "tempo_ms": 2.88
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 80,
+          "tempo_ms": 4.988
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 177,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 1623,
+      "blocos": [
+        1,
+        7,
+        11,
+        16,
+        19,
+        28,
+        32,
+        33,
+        36
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 48,
+          "tempo_ms": 2.755
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 46,
+          "tempo_ms": 5.141
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 178,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 11983,
+      "blocos": [
+        1,
+        9,
+        16,
+        17,
+        24,
+        28,
+        35,
+        36,
+        39,
+        42,
+        49,
+        50
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 245,
+          "tempo_ms": 2.7
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 240,
+          "tempo_ms": 4.696
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 179,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 29097,
+      "blocos": [
+        1,
+        9,
+        13,
+        14,
+        18,
+        23,
+        24,
+        29
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1005,
+          "tempo_ms": 2.759
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1005,
+          "tempo_ms": 4.941
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 180,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 12351,
+      "blocos": [
+        1,
+        3,
+        11,
+        13,
+        14,
+        20,
+        29,
+        34,
+        40,
+        42
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 295,
+          "tempo_ms": 2.968
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 295,
+          "tempo_ms": 4.873
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 181,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 26493,
+      "blocos": [
+        1,
+        1,
+        8,
+        12,
+        20,
+        25,
+        34,
+        39
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 680,
+          "tempo_ms": 3.043
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 680,
+          "tempo_ms": 4.766
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 182,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 24601,
+      "blocos": [
+        1,
+        7,
+        14,
+        22,
+        24,
+        28,
+        37,
+        45,
+        50,
+        51,
+        57,
+        61
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 408,
+          "tempo_ms": 2.618
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 404,
+          "tempo_ms": 4.837
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 183,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 12612,
+      "blocos": [
+        1,
+        6,
+        12,
+        19,
+        20,
+        29
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 436,
+          "tempo_ms": 2.915
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 436,
+          "tempo_ms": 4.848
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 184,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 2024,
+      "blocos": [
+        1,
+        3,
+        10,
+        16,
+        18,
+        27,
+        35,
+        39
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 52,
+          "tempo_ms": 2.8
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 52,
+          "tempo_ms": 5.027
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 185,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 6482,
+      "blocos": [
+        1,
+        5,
+        9,
+        12,
+        18,
+        26,
+        30,
+        36,
+        38,
+        43,
+        45
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 146,
+          "tempo_ms": 2.975
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 145,
+          "tempo_ms": 4.898
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 186,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 30556,
+      "blocos": [
+        1,
+        2,
+        4,
+        11,
+        12,
+        19,
+        20,
+        28,
+        36,
+        38,
+        39,
+        40
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 764,
+          "tempo_ms": 2.794
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 764,
+          "tempo_ms": 4.887
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 187,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 9166,
+      "blocos": [
+        1,
+        9,
+        14,
+        22,
+        27
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 344,
+          "tempo_ms": 2.77
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 341,
+          "tempo_ms": 5.057
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 188,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 29776,
+      "blocos": [
+        1,
+        2,
+        5,
+        9,
+        18,
+        27,
+        28,
+        29,
+        34,
+        40,
+        42,
+        43,
+        47
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 636,
+          "tempo_ms": 2.82
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 634,
+          "tempo_ms": 4.869
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 189,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 26377,
+      "blocos": [
+        1,
+        7,
+        11,
+        19,
+        25,
+        28,
+        32,
+        40,
+        46,
+        50,
+        51,
+        58,
+        66
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 403,
+          "tempo_ms": 3.07
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 400,
+          "tempo_ms": 5.104
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 190,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 20558,
+      "blocos": [
+        1,
+        5,
+        14,
+        18,
+        22,
+        29,
+        30,
+        35,
+        40,
+        44,
+        45,
+        46
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 449,
+          "tempo_ms": 2.887
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 447,
+          "tempo_ms": 4.969
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 191,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 27202,
+      "blocos": [
+        1,
+        9,
+        18,
+        27,
+        30
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 911,
+          "tempo_ms": 2.854
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 908,
+          "tempo_ms": 4.769
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 192,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 31195,
+      "blocos": [
+        1,
+        3,
+        12,
+        18,
+        20
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1561,
+          "tempo_ms": 2.824
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1561,
+          "tempo_ms": 4.688
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 193,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 24143,
+      "blocos": [
+        1,
+        3,
+        5,
+        10,
+        12
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 2013,
+          "tempo_ms": 2.668
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 2013,
+          "tempo_ms": 4.848
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 194,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 27813,
+      "blocos": [
+        1,
+        6,
+        15,
+        17,
+        20,
+        27,
+        36,
+        43,
+        44,
+        45,
+        47,
+        53
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 530,
+          "tempo_ms": 2.889
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 525,
+          "tempo_ms": 5.003
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 195,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 30129,
+      "blocos": [
+        1,
+        2,
+        10,
+        14,
+        18,
+        27,
+        32,
+        38,
+        39,
+        41,
+        43,
+        47
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 642,
+          "tempo_ms": 2.834
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 642,
+          "tempo_ms": 4.801
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 196,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 18099,
+      "blocos": [
+        1,
+        7,
+        15,
+        22,
+        28
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 651,
+          "tempo_ms": 2.885
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 648,
+          "tempo_ms": 4.888
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 197,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 26270,
+      "blocos": [
+        1,
+        4,
+        11,
+        12,
+        17,
+        19,
+        26,
+        33,
+        41,
+        49,
+        52,
+        61,
+        64
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 412,
+          "tempo_ms": 2.992
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 411,
+          "tempo_ms": 4.797
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 198,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 16482,
+      "blocos": [
+        1,
+        7,
+        13,
+        14,
+        18,
+        20,
+        28,
+        34
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 491,
+          "tempo_ms": 3.027
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 486,
+          "tempo_ms": 5.074
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 199,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 27438,
+      "blocos": [
+        1,
+        8,
+        17,
+        21,
+        27,
+        35,
+        43,
+        52,
+        57
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 482,
+          "tempo_ms": 2.904
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 482,
+          "tempo_ms": 5.033
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 200,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 18211,
+      "blocos": [
+        1,
+        6,
+        8,
+        9,
+        17,
+        23,
+        26,
+        27,
+        30,
+        33,
+        42,
+        51
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 361,
+          "tempo_ms": 2.901
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 359,
+          "tempo_ms": 4.895
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 201,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 32512,
+      "blocos": [
+        1,
+        7,
+        13,
+        19,
+        22,
+        24
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1358,
+          "tempo_ms": 2.822
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1355,
+          "tempo_ms": 4.905
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 202,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 15683,
+      "blocos": [
+        1,
+        6,
+        13,
+        14,
+        18,
+        25,
+        34,
+        35,
+        41,
+        48,
+        51
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 309,
+          "tempo_ms": 2.726
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 308,
+          "tempo_ms": 5.021
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 203,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 12789,
+      "blocos": [
+        1,
+        7,
+        11,
+        19,
+        24,
+        33,
+        41,
+        45,
+        48,
+        56
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 231,
+          "tempo_ms": 3.056
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 229,
+          "tempo_ms": 4.868
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 204,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 13801,
+      "blocos": [
+        1,
+        9,
+        16,
+        22,
+        27,
+        32,
+        37,
+        44,
+        48
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 291,
+          "tempo_ms": 3.037
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 288,
+          "tempo_ms": 4.905
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 205,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 9213,
+      "blocos": [
+        1,
+        7,
+        10,
+        19,
+        23,
+        31
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 303,
+          "tempo_ms": 2.628
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 299,
+          "tempo_ms": 4.806
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 206,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 14222,
+      "blocos": [
+        1,
+        2,
+        10,
+        13,
+        20,
+        26,
+        27,
+        31,
+        33,
+        39,
+        42,
+        51,
+        58,
+        61
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 238,
+          "tempo_ms": 2.852
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 234,
+          "tempo_ms": 4.732
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 207,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 92,
+      "blocos": [
+        1,
+        1,
+        7,
+        13,
+        15,
+        20,
+        27,
+        33,
+        40
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "tempo_excedido",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 8,
+          "tempo_ms": 3.024
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 4,
+          "tempo_ms": 4.968
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 208,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 7794,
+      "blocos": [
+        1,
+        3,
+        9,
+        13,
+        22,
+        29
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 269,
+          "tempo_ms": 2.927
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 269,
+          "tempo_ms": 4.576
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 209,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 3356,
+      "blocos": [
+        1,
+        8,
+        13,
+        17,
+        19,
+        25,
+        33,
+        41,
+        46,
+        50,
+        52,
+        60,
+        69
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 52,
+          "tempo_ms": 2.898
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 50,
+          "tempo_ms": 4.803
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 210,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 3175,
+      "blocos": [
+        1,
+        9,
+        14,
+        23,
+        25,
+        27,
+        35,
+        40,
+        47
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 69,
+          "tempo_ms": 2.806
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 68,
+          "tempo_ms": 4.617
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 211,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 25319,
+      "blocos": [
+        1,
+        4,
+        12,
+        16,
+        22,
+        29,
+        38,
+        43,
+        49,
+        52,
+        58,
+        60,
+        67,
+        75
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 339,
+          "tempo_ms": 2.909
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 338,
+          "tempo_ms": 4.949
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 212,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 19120,
+      "blocos": [
+        1,
+        1,
+        4,
+        5,
+        10,
+        15,
+        21,
+        28,
+        30,
+        34,
+        38,
+        40,
+        41
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 468,
+          "tempo_ms": 2.915
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 467,
+          "tempo_ms": 4.627
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 213,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 1148,
+      "blocos": [
+        1,
+        2,
+        5,
+        12,
+        17,
+        25,
+        29,
+        37
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 32,
+          "tempo_ms": 2.918
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 32,
+          "tempo_ms": 4.999
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 214,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 21359,
+      "blocos": [
+        1,
+        1,
+        5,
+        11,
+        12,
+        17,
+        23,
+        31
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 689,
+          "tempo_ms": 2.961
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 689,
+          "tempo_ms": 5.038
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 215,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 17164,
+      "blocos": [
+        1,
+        7,
+        14,
+        16,
+        25,
+        28,
+        32,
+        39,
+        42,
+        49,
+        56
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 307,
+          "tempo_ms": 2.822
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 307,
+          "tempo_ms": 4.908
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 216,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 3635,
+      "blocos": [
+        1,
+        3,
+        9,
+        15,
+        21,
+        29,
+        33
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 113,
+          "tempo_ms": 2.766
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 111,
+          "tempo_ms": 4.78
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 217,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 13462,
+      "blocos": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        18,
+        24,
+        29,
+        34,
+        41,
+        44,
+        48,
+        53
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 254,
+          "tempo_ms": 2.97
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 254,
+          "tempo_ms": 4.736
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 218,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 15926,
+      "blocos": [
+        1,
+        8,
+        9,
+        16,
+        23,
+        31,
+        35,
+        44
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 369,
+          "tempo_ms": 2.92
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 363,
+          "tempo_ms": 4.625
+        }
+      },
+      "excesso_gulosa": 6
+    },
+    {
+      "id": 219,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 3175,
+      "blocos": [
+        1,
+        1,
+        3,
+        5,
+        9,
+        17,
+        21,
+        23
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 139,
+          "tempo_ms": 2.875
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 139,
+          "tempo_ms": 4.917
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 220,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 2405,
+      "blocos": [
+        1,
+        3,
+        7,
+        15,
+        16,
+        17,
+        25,
+        27
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 91,
+          "tempo_ms": 3.046
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 90,
+          "tempo_ms": 4.844
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 221,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 4191,
+      "blocos": [
+        1,
+        2,
+        8,
+        11,
+        12
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 351,
+          "tempo_ms": 2.806
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 350,
+          "tempo_ms": 4.939
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 222,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 28323,
+      "blocos": [
+        1,
+        6,
+        12,
+        21,
+        24,
+        32,
+        34,
+        42,
+        43,
+        46,
+        52,
+        56,
+        62,
+        66
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 433,
+          "tempo_ms": 2.682
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 430,
+          "tempo_ms": 5.027
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 223,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 27896,
+      "blocos": [
+        1,
+        6,
+        15,
+        16,
+        18
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1553,
+          "tempo_ms": 2.756
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1550,
+          "tempo_ms": 4.749
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 224,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 29447,
+      "blocos": [
+        1,
+        7,
+        10,
+        19,
+        22,
+        25,
+        31,
+        37,
+        42,
+        47
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 627,
+          "tempo_ms": 2.973
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 627,
+          "tempo_ms": 4.776
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 225,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 10558,
+      "blocos": [
+        1,
+        9,
+        18,
+        24,
+        27,
+        29,
+        38
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 281,
+          "tempo_ms": 2.822
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 279,
+          "tempo_ms": 5.102
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 226,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 24413,
+      "blocos": [
+        1,
+        5,
+        12,
+        20,
+        29,
+        30,
+        37
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 660,
+          "tempo_ms": 2.878
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 660,
+          "tempo_ms": 4.736
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 227,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 13267,
+      "blocos": [
+        1,
+        5,
+        10,
+        17,
+        19,
+        27,
+        35,
+        43,
+        48,
+        55,
+        58
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 229,
+          "tempo_ms": 2.889
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 229,
+          "tempo_ms": 4.767
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 228,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 5220,
+      "blocos": [
+        1,
+        6,
+        15,
+        17,
+        23,
+        31,
+        37,
+        41,
+        42
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 126,
+          "tempo_ms": 2.881
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 125,
+          "tempo_ms": 4.853
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 229,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 17696,
+      "blocos": [
+        1,
+        8,
+        11,
+        13,
+        16,
+        18
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 985,
+          "tempo_ms": 3.01
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 984,
+          "tempo_ms": 4.503
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 230,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 31213,
+      "blocos": [
+        1,
+        8,
+        12,
+        17,
+        23,
+        24,
+        33,
+        40,
+        44
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 710,
+          "tempo_ms": 3.086
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 710,
+          "tempo_ms": 5.173
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 231,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 20800,
+      "blocos": [
+        1,
+        4,
+        12,
+        18,
+        19,
+        27
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 774,
+          "tempo_ms": 2.716
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 771,
+          "tempo_ms": 4.794
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 232,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 17974,
+      "blocos": [
+        1,
+        1,
+        2,
+        3,
+        12,
+        17,
+        22,
+        24,
+        29,
+        34
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 529,
+          "tempo_ms": 2.943
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 529,
+          "tempo_ms": 4.849
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 233,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 15137,
+      "blocos": [
+        1,
+        9,
+        13,
+        15,
+        17,
+        20,
+        28,
+        34,
+        40,
+        44,
+        49
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 310,
+          "tempo_ms": 2.956
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 310,
+          "tempo_ms": 4.848
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 234,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 10042,
+      "blocos": [
+        1,
+        3,
+        8,
+        16,
+        19,
+        26,
+        28,
+        37,
+        44,
+        49,
+        54
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 187,
+          "tempo_ms": 2.855
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 187,
+          "tempo_ms": 4.848
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 235,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 17115,
+      "blocos": [
+        1,
+        2,
+        3,
+        11,
+        15,
+        22,
+        25,
+        31,
+        37,
+        41,
+        46
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 373,
+          "tempo_ms": 2.875
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 373,
+          "tempo_ms": 5.011
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 236,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 29546,
+      "blocos": [
+        1,
+        5,
+        10,
+        13,
+        18
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1645,
+          "tempo_ms": 2.706
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1642,
+          "tempo_ms": 4.896
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 237,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 13139,
+      "blocos": [
+        1,
+        5,
+        11,
+        14,
+        16,
+        22
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 598,
+          "tempo_ms": 2.805
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 598,
+          "tempo_ms": 4.78
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 238,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 9792,
+      "blocos": [
+        1,
+        8,
+        11,
+        14,
+        17,
+        26,
+        35,
+        42,
+        47,
+        48,
+        56,
+        59,
+        67
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 149,
+          "tempo_ms": 2.909
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 147,
+          "tempo_ms": 5.091
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 239,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 29518,
+      "blocos": [
+        1,
+        6,
+        7,
+        13,
+        22,
+        26,
+        35,
+        38,
+        39,
+        43,
+        47,
+        55,
+        61
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 484,
+          "tempo_ms": 2.999
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 484,
+          "tempo_ms": 5.209
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 240,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 30225,
+      "blocos": [
+        1,
+        9,
+        11,
+        15,
+        21,
+        26,
+        27,
+        34,
+        35,
+        42,
+        51,
+        57
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 531,
+          "tempo_ms": 2.676
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 531,
+          "tempo_ms": 4.977
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 241,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 12788,
+      "blocos": [
+        1,
+        1,
+        5,
+        12,
+        19,
+        24,
+        26,
+        27,
+        28,
+        33,
+        39,
+        40
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 320,
+          "tempo_ms": 2.945
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 320,
+          "tempo_ms": 5.025
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 242,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 21326,
+      "blocos": [
+        1,
+        7,
+        14,
+        21,
+        27,
+        29,
+        31,
+        33,
+        39,
+        41,
+        50,
+        55
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 388,
+          "tempo_ms": 2.894
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 388,
+          "tempo_ms": 4.937
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 243,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 29240,
+      "blocos": [
+        1,
+        2,
+        11,
+        13,
+        16,
+        21,
+        26,
+        32,
+        33,
+        42,
+        45
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 651,
+          "tempo_ms": 2.772
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 651,
+          "tempo_ms": 4.888
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 244,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 24952,
+      "blocos": [
+        1,
+        7,
+        12,
+        16,
+        19,
+        20,
+        24,
+        29,
+        32,
+        40,
+        42,
+        48
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 520,
+          "tempo_ms": 3.044
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 520,
+          "tempo_ms": 5.035
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 245,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 10024,
+      "blocos": [
+        1,
+        3,
+        8,
+        11,
+        16,
+        23,
+        30,
+        35,
+        40,
+        41,
+        45,
+        53,
+        57,
+        58
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 174,
+          "tempo_ms": 2.749
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 173,
+          "tempo_ms": 4.94
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 246,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 6646,
+      "blocos": [
+        1,
+        6,
+        10,
+        14,
+        15,
+        21,
+        30,
+        37,
+        45,
+        53
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 126,
+          "tempo_ms": 2.973
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 126,
+          "tempo_ms": 4.676
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 247,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 13155,
+      "blocos": [
+        1,
+        8,
+        13,
+        18,
+        19
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 699,
+          "tempo_ms": 2.925
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 693,
+          "tempo_ms": 4.78
+        }
+      },
+      "excesso_gulosa": 6
+    },
+    {
+      "id": 248,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 19767,
+      "blocos": [
+        1,
+        1,
+        10,
+        14,
+        20,
+        29
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 686,
+          "tempo_ms": 2.73
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 684,
+          "tempo_ms": 4.929
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 249,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 5404,
+      "blocos": [
+        1,
+        7,
+        12,
+        17,
+        25,
+        34,
+        36,
+        45,
+        47,
+        54,
+        59,
+        63,
+        69
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 84,
+          "tempo_ms": 2.694
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 79,
+          "tempo_ms": 5.111
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 250,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 24150,
+      "blocos": [
+        1,
+        3,
+        4,
+        10,
+        12,
+        20
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1208,
+          "tempo_ms": 2.86
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1208,
+          "tempo_ms": 4.931
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 251,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 5703,
+      "blocos": [
+        1,
+        5,
+        10,
+        19,
+        21,
+        30,
+        33,
+        39,
+        42,
+        48
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 119,
+          "tempo_ms": 2.878
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 119,
+          "tempo_ms": 4.877
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 252,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 29025,
+      "blocos": [
+        1,
+        8,
+        9,
+        18,
+        20,
+        22,
+        25,
+        29,
+        33,
+        40
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 726,
+          "tempo_ms": 2.683
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 726,
+          "tempo_ms": 4.858
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 253,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 7104,
+      "blocos": [
+        1,
+        7,
+        11,
+        17,
+        25
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 288,
+          "tempo_ms": 2.823
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 286,
+          "tempo_ms": 4.915
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 254,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 7413,
+      "blocos": [
+        1,
+        6,
+        12,
+        20,
+        26,
+        33,
+        35
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 214,
+          "tempo_ms": 2.916
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 213,
+          "tempo_ms": 4.842
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 255,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 10074,
+      "blocos": [
+        1,
+        1,
+        4,
+        12,
+        16,
+        22,
+        29,
+        36,
+        44,
+        45,
+        52,
+        55
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 186,
+          "tempo_ms": 2.756
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 184,
+          "tempo_ms": 4.844
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 256,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 18521,
+      "blocos": [
+        1,
+        6,
+        9,
+        10,
+        17,
+        18,
+        22,
+        29
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 640,
+          "tempo_ms": 2.695
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 640,
+          "tempo_ms": 4.71
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 257,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 18750,
+      "blocos": [
+        1,
+        9,
+        12,
+        17,
+        23
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 820,
+          "tempo_ms": 2.706
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 816,
+          "tempo_ms": 4.879
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 258,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 29621,
+      "blocos": [
+        1,
+        2,
+        11,
+        20,
+        24,
+        32,
+        39,
+        42,
+        48,
+        55,
+        64,
+        68,
+        75,
+        82
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 366,
+          "tempo_ms": 2.898
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 362,
+          "tempo_ms": 5.104
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 259,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 14900,
+      "blocos": [
+        1,
+        6,
+        10,
+        19,
+        21,
+        24,
+        32,
+        35,
+        44
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 343,
+          "tempo_ms": 2.995
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 340,
+          "tempo_ms": 5.044
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 260,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 2687,
+      "blocos": [
+        1,
+        6,
+        13,
+        17,
+        19,
+        23,
+        31,
+        40,
+        45,
+        49
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 56,
+          "tempo_ms": 2.888
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 55,
+          "tempo_ms": 4.942
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 261,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 21881,
+      "blocos": [
+        1,
+        4,
+        13,
+        20,
+        26,
+        34,
+        36,
+        41,
+        50,
+        53,
+        58
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 380,
+          "tempo_ms": 2.804
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 378,
+          "tempo_ms": 4.943
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 262,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 4734,
+      "blocos": [
+        1,
+        2,
+        11,
+        15,
+        24,
+        25,
+        31,
+        33,
+        34
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 143,
+          "tempo_ms": 2.893
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 140,
+          "tempo_ms": 5.079
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 263,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 5715,
+      "blocos": [
+        1,
+        9,
+        14,
+        18,
+        26
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 223,
+          "tempo_ms": 2.525
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 222,
+          "tempo_ms": 4.856
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 264,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 15854,
+      "blocos": [
+        1,
+        3,
+        5,
+        14,
+        15,
+        16,
+        25,
+        27,
+        30,
+        35,
+        39
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 409,
+          "tempo_ms": 2.712
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 408,
+          "tempo_ms": 4.805
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 265,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 32414,
+      "blocos": [
+        1,
+        1,
+        6,
+        10,
+        19,
+        26
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1250,
+          "tempo_ms": 2.861
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1248,
+          "tempo_ms": 4.85
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 266,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 7733,
+      "blocos": [
+        1,
+        4,
+        10,
+        12,
+        18,
+        19,
+        26,
+        27,
+        35,
+        38,
+        44,
+        49,
+        55,
+        64
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 122,
+          "tempo_ms": 2.863
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 122,
+          "tempo_ms": 4.966
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 267,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 4853,
+      "blocos": [
+        1,
+        1,
+        6,
+        9,
+        18,
+        24
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 207,
+          "tempo_ms": 2.932
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 205,
+          "tempo_ms": 4.953
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 268,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 18069,
+      "blocos": [
+        1,
+        9,
+        17,
+        18,
+        26,
+        35
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 517,
+          "tempo_ms": 2.833
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 517,
+          "tempo_ms": 4.902
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 269,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 11380,
+      "blocos": [
+        1,
+        1,
+        3,
+        4,
+        9,
+        18,
+        22,
+        29,
+        31,
+        34,
+        43,
+        45
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 256,
+          "tempo_ms": 2.792
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 254,
+          "tempo_ms": 5.108
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 270,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 19322,
+      "blocos": [
+        1,
+        2,
+        8,
+        16,
+        23,
+        27,
+        32,
+        39
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 497,
+          "tempo_ms": 3.005
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 497,
+          "tempo_ms": 4.994
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 271,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 26072,
+      "blocos": [
+        1,
+        5,
+        14,
+        18,
+        24,
+        33,
+        36,
+        43
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 607,
+          "tempo_ms": 2.879
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 607,
+          "tempo_ms": 5.309
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 272,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 1205,
+      "blocos": [
+        1,
+        9,
+        17,
+        20,
+        25,
+        33,
+        34,
+        43,
+        44,
+        50,
+        51,
+        57,
+        60,
+        62
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 22,
+          "tempo_ms": 3.358
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 20,
+          "tempo_ms": 4.884
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 273,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 31143,
+      "blocos": [
+        1,
+        7,
+        15,
+        16,
+        21,
+        27
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1159,
+          "tempo_ms": 2.793
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1155,
+          "tempo_ms": 4.9
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 274,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 23103,
+      "blocos": [
+        1,
+        8,
+        9,
+        14,
+        20,
+        24,
+        29,
+        36,
+        43,
+        51,
+        54,
+        62
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 376,
+          "tempo_ms": 2.714
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 374,
+          "tempo_ms": 4.835
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 275,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 15190,
+      "blocos": [
+        1,
+        2,
+        11,
+        15,
+        19,
+        26,
+        35,
+        43,
+        44
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 350,
+          "tempo_ms": 2.723
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 346,
+          "tempo_ms": 4.86
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 276,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 12534,
+      "blocos": [
+        1,
+        6,
+        9,
+        16,
+        22,
+        28,
+        31,
+        37
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 339,
+          "tempo_ms": 2.871
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 339,
+          "tempo_ms": 4.91
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 277,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 18750,
+      "blocos": [
+        1,
+        2,
+        3,
+        8,
+        16
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1174,
+          "tempo_ms": 2.766
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1174,
+          "tempo_ms": 4.99
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 278,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 19595,
+      "blocos": [
+        1,
+        2,
+        6,
+        9,
+        14,
+        17,
+        18,
+        26,
+        27
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 727,
+          "tempo_ms": 2.907
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 726,
+          "tempo_ms": 4.901
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 279,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 25739,
+      "blocos": [
+        1,
+        6,
+        9,
+        12,
+        14,
+        18,
+        19,
+        21,
+        22
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1170,
+          "tempo_ms": 2.995
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1170,
+          "tempo_ms": 4.967
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 280,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 11849,
+      "blocos": [
+        1,
+        8,
+        10,
+        11,
+        12,
+        19,
+        20
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 594,
+          "tempo_ms": 3.042
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 593,
+          "tempo_ms": 4.967
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 281,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 32715,
+      "blocos": [
+        1,
+        1,
+        7,
+        16,
+        23,
+        24,
+        30,
+        35,
+        37
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 885,
+          "tempo_ms": 2.939
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 885,
+          "tempo_ms": 5.032
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 282,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 12608,
+      "blocos": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        12,
+        13
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 972,
+          "tempo_ms": 2.778
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 970,
+          "tempo_ms": 4.887
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 283,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 9121,
+      "blocos": [
+        1,
+        3,
+        5,
+        6,
+        11
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 831,
+          "tempo_ms": 2.893
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 831,
+          "tempo_ms": 5.034
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 284,
+      "grupo": "udebug",
+      "n": 9,
+      "m": 13692,
+      "blocos": [
+        1,
+        1,
+        2,
+        6,
+        15,
+        16,
+        22,
+        23,
+        29
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 474,
+          "tempo_ms": 2.737
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 473,
+          "tempo_ms": 4.756
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 285,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 22289,
+      "blocos": [
+        1,
+        5,
+        9,
+        16,
+        19,
+        22,
+        30,
+        33,
+        41,
+        47,
+        56
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 399,
+          "tempo_ms": 2.875
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 399,
+          "tempo_ms": 4.997
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 286,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 23091,
+      "blocos": [
+        1,
+        5,
+        9,
+        17,
+        22,
+        30,
+        38
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 611,
+          "tempo_ms": 2.622
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 610,
+          "tempo_ms": 4.861
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 287,
+      "grupo": "udebug",
+      "n": 12,
+      "m": 30473,
+      "blocos": [
+        1,
+        6,
+        15,
+        20,
+        26,
+        35,
+        37,
+        39,
+        41,
+        50,
+        55,
+        63
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 487,
+          "tempo_ms": 2.768
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 485,
+          "tempo_ms": 5.106
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 288,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 24794,
+      "blocos": [
+        1,
+        9,
+        14,
+        15,
+        21,
+        28,
+        32,
+        40,
+        46,
+        50,
+        55,
+        64,
+        69,
+        73
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 341,
+          "tempo_ms": 2.793
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 340,
+          "tempo_ms": 5.167
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 289,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 20922,
+      "blocos": [
+        1,
+        4,
+        8,
+        17,
+        21,
+        30,
+        38
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 552,
+          "tempo_ms": 2.97
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 551,
+          "tempo_ms": 5.185
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 290,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 11405,
+      "blocos": [
+        1,
+        1,
+        9,
+        12,
+        20,
+        21,
+        25
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 461,
+          "tempo_ms": 2.781
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 457,
+          "tempo_ms": 4.79
+        }
+      },
+      "excesso_gulosa": 4
+    },
+    {
+      "id": 291,
+      "grupo": "udebug",
+      "n": 14,
+      "m": 14518,
+      "blocos": [
+        1,
+        6,
+        12,
+        13,
+        19,
+        22,
+        27,
+        28,
+        29,
+        36,
+        44,
+        48,
+        55,
+        61
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 238,
+          "tempo_ms": 2.73
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 238,
+          "tempo_ms": 5.423
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 292,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 15497,
+      "blocos": [
+        1,
+        1,
+        5,
+        14,
+        21
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 740,
+          "tempo_ms": 2.983
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 740,
+          "tempo_ms": 4.772
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 293,
+      "grupo": "udebug",
+      "n": 6,
+      "m": 19597,
+      "blocos": [
+        1,
+        5,
+        14,
+        20,
+        21,
+        28
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 704,
+          "tempo_ms": 2.823
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 701,
+          "tempo_ms": 5.006
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 294,
+      "grupo": "udebug",
+      "n": 5,
+      "m": 23730,
+      "blocos": [
+        1,
+        2,
+        4,
+        11,
+        17
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 1397,
+          "tempo_ms": 3.05
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 1397,
+          "tempo_ms": 4.939
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 295,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 16601,
+      "blocos": [
+        1,
+        1,
+        9,
+        15,
+        18,
+        23,
+        29,
+        30,
+        34,
+        37,
+        45
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 373,
+          "tempo_ms": 3.018
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 370,
+          "tempo_ms": 5.158
+        }
+      },
+      "excesso_gulosa": 3
+    },
+    {
+      "id": 296,
+      "grupo": "udebug",
+      "n": 7,
+      "m": 4221,
+      "blocos": [
+        1,
+        3,
+        8,
+        10,
+        13,
+        21,
+        24
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 176,
+          "tempo_ms": 3.059
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 176,
+          "tempo_ms": 5.368
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 297,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 11955,
+      "blocos": [
+        1,
+        4,
+        13,
+        18,
+        23,
+        27,
+        34,
+        42,
+        46,
+        49
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 246,
+          "tempo_ms": 2.885
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 245,
+          "tempo_ms": 4.939
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 298,
+      "grupo": "udebug",
+      "n": 8,
+      "m": 2411,
+      "blocos": [
+        1,
+        6,
+        9,
+        14,
+        22,
+        23,
+        25,
+        28
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 89,
+          "tempo_ms": 2.832
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 87,
+          "tempo_ms": 5.042
+        }
+      },
+      "excesso_gulosa": 2
+    },
+    {
+      "id": 299,
+      "grupo": "udebug",
+      "n": 13,
+      "m": 22291,
+      "blocos": [
+        1,
+        3,
+        12,
+        20,
+        22,
+        29,
+        37,
+        45,
+        50,
+        57,
+        66,
+        75,
+        83
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 271,
+          "tempo_ms": 2.876
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 270,
+          "tempo_ms": 5.139
+        }
+      },
+      "excesso_gulosa": 1
+    },
+    {
+      "id": 300,
+      "grupo": "udebug",
+      "n": 10,
+      "m": 14510,
+      "blocos": [
+        1,
+        8,
+        16,
+        17,
+        26,
+        34,
+        39,
+        43,
+        48,
+        56
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 265,
+          "tempo_ms": 2.685
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 260,
+          "tempo_ms": 5.025
+        }
+      },
+      "excesso_gulosa": 5
+    },
+    {
+      "id": 301,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 104805,
+      "blocos": [
+        1,
+        9,
+        10,
+        16,
+        24,
+        25,
+        29,
+        37,
+        40,
+        42,
+        49
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 2140,
+          "tempo_ms": 2.911
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 2140,
+          "tempo_ms": 5.147
+        }
+      },
+      "excesso_gulosa": 0
+    },
+    {
+      "id": 302,
+      "grupo": "udebug",
+      "n": 11,
+      "m": 1000000,
+      "blocos": [
+        1,
+        9,
+        10,
+        16,
+        24,
+        25,
+        29,
+        37,
+        40,
+        42,
+        49
+      ],
+      "execucoes": {
+        "ingenua": {
+          "status": "pulado",
+          "resposta": null,
+          "tempo_ms": null
+        },
+        "gulosa": {
+          "status": "ok",
+          "resposta": 20416,
+          "tempo_ms": 2.74
+        },
+        "dp": {
+          "status": "ok",
+          "resposta": 20409,
+          "tempo_ms": 5.251
+        }
+      },
+      "excesso_gulosa": 7
+    }
+  ]
+}

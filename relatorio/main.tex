@@ -1,0 +1,650 @@
+\documentclass[12pt]{article}
+
+\usepackage{sbc-template}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{listings}
+\usepackage{xcolor}
+
+\sloppy
+\graphicspath{{experimentos/}}
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  frame=single,
+  numbers=left,
+  numberstyle=\tiny,
+  showstringspaces=false,
+  tabsize=4
+}
+
+\title{Comparação de Técnicas de Projeto de Algoritmos e Análise de
+Complexidade: Bolhas e Baldes, Guerra e Festival de Estátuas de Gelo}
+
+\author{Antonio Gemesson Sousa de Oliveira\inst{1}\\
+Ivan Vitor Dias de Oliveira\inst{1}\\
+Gleidson Luan Sena Alves\inst{1}}
+
+\address{Curso de Bacharelado em Ciência da Computação\\
+Centro de Ciências da Natureza -- Universidade Federal do Piauí (UFPI)\\
+Teresina -- PI -- Brasil\\
+\mbox{}\\[-6pt]
+\parbox{6cm}{\centering\footnotesize\ttfamily
+\{antonio.gemesson,\\ gleidson.alves,\\
+ivan.oliveira\}@ufpi.edu.br}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This paper compares inefficient and optimized algorithms for three
+Beecrowd problems. Inversions are counted with divide and conquer, a maximum
+matching is obtained with a greedy strategy, and the minimum coin-change
+problem is solved with dynamic programming. For the latter, we also discuss a
+brute-force recursion, a non-optimal greedy heuristic, and the NP-completeness
+of its decision version. Local experiments include seven input sizes for
+problem 1088, eight for 2095, and 139 generated instances plus 302 uDebug
+cases for 1034. On Beecrowd, every inefficient solution received Time Limit
+Exceeded and every optimized solution was Accepted; the greedy heuristic for
+1034 received Wrong Answer, and a first DP version also exceeded the time
+limit until the table reset and size were reduced.
+\end{abstract}
+
+\begin{resumo}
+Este trabalho compara soluções ineficientes e otimizadas para três problemas
+do Beecrowd. A contagem de inversões usa divisão e conquista, a maximização de
+vitórias usa uma estratégia gulosa e o troco mínimo é resolvido por
+programação dinâmica. Para este último, também são discutidos a recursão
+exaustiva, uma heurística gulosa não ótima e a NP-completude da versão de
+decisão. Os experimentos locais usam sete tamanhos para o problema 1088,
+oito para o 2095, 139 instâncias geradas e 302 casos do uDebug para o 1034.
+No Beecrowd, todas as soluções ineficientes receberam \emph{Time Limit
+Exceeded} e todas as otimizadas foram aceitas; a heurística gulosa do 1034
+recebeu \emph{Wrong Answer}, e uma primeira versão da DP também excedeu o
+tempo até que a reinicialização e o tamanho da tabela fossem reduzidos.
+\end{resumo}
+
+\section{Introdução}
+
+A análise de algoritmos considera tanto a corretude quanto os recursos
+necessários à execução. Estratégias diretas podem ser suficientes para
+instâncias pequenas, mas tornam-se inviáveis quando o tamanho da entrada
+cresce. Este trabalho compara duas abordagens para cada um de três problemas
+selecionados no enunciado da disciplina: Beecrowd 1088, \emph{Bolhas e
+Baldes}; 2095, \emph{Guerra}; e 1034, \emph{Festival de Estátuas de Gelo}
+\cite{beecrowd1088,beecrowd2095,beecrowd1034}.
+
+Na Parte 1, são descritas soluções ineficientes e soluções otimizadas por
+divisão e conquista, estratégia gulosa e programação dinâmica. A Parte 2
+aprofundada é dedicada ao problema 1034: a recursão sem memoização, uma
+heurística gulosa, a versão de decisão do troco mínimo e seus experimentos.
+As análises assintóticas seguem a notação usual de crescimento de funções
+\cite{cormen}.
+
+\section{Problema 1088: Bolhas e Baldes}
+
+\subsection{Descrição e observação matemática}
+
+O problema fornece uma sequência e pergunta qual jogador vence quando cada
+jogada troca um par adjacente fora de ordem. Uma \emph{inversão} é um par de
+posições $i<j$ tal que $a_i>a_j$. A troca de dois elementos adjacentes fora
+de ordem reduz o número de inversões exatamente em um: a relação de ordem
+entre esses dois elementos muda, enquanto suas relações com os demais
+elementos não mudam no total.
+
+Consequentemente, toda sequência legal de jogadas tem comprimento igual ao
+número inicial de inversões. Como Marcelo inicia, ele vence quando esse
+número é ímpar; quando é par, Carlos vence. Assim, basta calcular a paridade
+das inversões, não é necessário simular uma escolha estratégica dos
+jogadores.
+
+\subsection{Solução ineficiente: Bubble Sort}
+
+A implementação ineficiente percorre os pares adjacentes como no Bubble
+Sort e conta as trocas. Cada troca realizada corresponde a uma inversão
+eliminada, portanto o total contado é precisamente o número de inversões.
+Dois laços percorrem a sequência, resultando em tempo
+$\mathcal{O}(N^2)$ e espaço adicional $\mathcal{O}(1)$, além do vetor de
+entrada.
+
+\subsection{Solução otimizada: divisão e conquista}
+
+A solução otimizada adapta o Merge Sort para contar inversões durante a
+intercalação. As inversões inteiramente à esquerda ou à direita são contadas
+recursivamente. Durante o \emph{merge}, se o próximo elemento escolhido vem
+da metade direita e é menor que os elementos ainda não consumidos da metade
+esquerda, cada um desses elementos da esquerda forma uma inversão com ele.
+Somar a quantidade restante da metade esquerda conta todas as inversões
+cruzadas.
+
+Essa decomposição é correta porque toda inversão pertence a exatamente uma
+das três categorias: inteiramente na metade esquerda, inteiramente na metade
+direita ou cruzando as duas metades. O algoritmo de intercalação conta todas
+as inversões da terceira categoria. A recorrência é
+$T(N)=2T(N/2)+\mathcal{O}(N)$, logo o tempo é
+$\mathcal{O}(N\log N)$ e o espaço auxiliar é $\mathcal{O}(N)$.
+
+\subsection{Evidência empírica e lições aprendidas}
+
+As versões foram compiladas com \texttt{g++ -O2 -std=c++17}. Foram usadas
+permutações decrescentes, que geram o maior número de trocas do Bubble Sort,
+com cinco execuções por tamanho; a Tabela~\ref{tab:1088-tempos} reporta a
+mediana em milissegundos. Os tempos incluem a inicialização do processo e
+leitura da entrada, mas não a compilação. Para tamanhos pequenos, esse custo
+fixo é comparável ao tempo de execução; a partir de $N=2000$, a diferença
+entre as curvas torna-se mais visível. As execuções foram realizadas em
+Linux (kernel 6.18.62, glibc 2.44); os dados completos estão em
+\texttt{parte1/experimentos/tempos\_parte1.json}.
+
+\begin{table}[htbp]
+\centering
+\caption{Tempos locais do problema 1088 em permutações decrescentes.}
+\label{tab:1088-tempos}
+\small
+\begin{tabular}{rrrr}
+\toprule
+$N$ & Bubble Sort (ms) & Merge Sort (ms) & Aceleração\\
+\midrule
+100 & 3.063 & 3.186 & 0.96$\times$\\
+500 & 3.510 & 3.557 & 0.99$\times$\\
+1\,000 & 4.918 & 3.503 & 1.40$\times$\\
+2\,000 & 9.957 & 3.743 & 2.66$\times$\\
+5\,000 & 44.696 & 4.295 & 10.41$\times$\\
+10\,000 & 166.675 & 5.991 & 27.82$\times$\\
+16\,000 & 423.073 & 7.168 & 59.02$\times$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.85\textwidth]{tempos-1088.pdf}
+\caption{Tempos locais das duas soluções do problema 1088. Eixo vertical
+logarítmico; entrada decrescente.}
+\label{fig:tempos-1088}
+\end{figure}
+
+O Bubble Sort ficou próximo da versão otimizada nos menores tamanhos devido
+ao custo de inicialização, mas chegou a cerca de 59 vezes o tempo do Merge
+Sort em $N=16\,000$. Isso é coerente com as complexidades teóricas
+$\mathcal{O}(N^2)$ e $\mathcal{O}(N\log N)$, respectivamente. No Beecrowd, a versão
+com Bubble Sort recebeu \emph{Time Limit Exceeded} (3,000~s), enquanto a
+versão com Merge Sort foi aceita em 0,300~s
+(Tabela~\ref{tab:beecrowd}).
+
+O principal aprendizado é que a formulação do problema como paridade de
+inversões remove a necessidade de simular as jogadas. O Merge Sort, além de
+ordenar, fornece uma estrutura de divisão e conquista na qual as inversões
+podem ser contadas sem enumerar todos os pares.
+
+\section{Problema 2095: Guerra}
+
+\subsection{Descrição}
+
+Há duas listas de habilidades e uma delas tem ordem fixa nas batalhas. A
+ordem dos soldados da outra lista pode ser escolhida. Uma batalha é vencida
+quando a habilidade do soldado escalado é estritamente maior que a do
+adversário. O objetivo é maximizar a quantidade de vitórias.
+
+\subsection{Solução ineficiente: permutações}
+
+A implementação ordena inicialmente a lista que pode ser reorganizada e
+enumera suas permutações com \texttt{next\_permutation}. Para cada permutação,
+conta as posições em que a habilidade amiga supera a adversária e mantém o
+máximo. A ordenação inicial é necessária para que \texttt{next\_permutation}
+visite todas as permutações lexicográficas.
+
+No pior caso, quando as habilidades são distintas, há $S!$ permutações e
+cada uma é avaliada em $\mathcal{O}(S)$; o tempo é
+$\mathcal{O}(S!\,S)$. O espaço adicional é $\mathcal{O}(S)$. Com valores
+repetidos, a função visita apenas permutações distintas, mas a cota de pior
+caso permanece fatorial.
+
+\subsection{Solução otimizada: guloso com multiset}
+
+Para cada adversário, na ordem fixa, a solução gulosa procura o menor soldado
+disponível cuja habilidade seja estritamente maior, usando
+\texttt{upper\_bound}. Se existir, esse soldado é usado para vencer; caso
+contrário, o soldado disponível mais fraco é descartado, pois nenhum soldado
+restante vence a batalha atual. A estrutura \texttt{multiset} permite buscar
+e remover em $\mathcal{O}(\log S)$; a construção também custa
+$\mathcal{O}(S\log S)$. O tempo total é $\mathcal{O}(S\log S)$ e o espaço é
+$\mathcal{O}(S)$.
+
+\paragraph{Argumento de corretude.}
+Considere a batalha atual com adversário de habilidade $e$ e o menor soldado
+disponível $x$ tal que $x>e$. Se uma solução ótima usa um soldado mais forte
+$y$ nessa batalha e reserva $x$ para outra batalha, então $x$ também vence a
+batalha atual. Se $x$ era usado para vencer uma batalha futura de habilidade
+$e'$, então $x>e'$ e, como $y>x$, $y$ também vence essa batalha. Trocar os
+papéis de $x$ e $y$ preserva o número de vitórias. Portanto, existe uma
+solução ótima que usa $x$ agora. Se nenhum soldado vence $e$, sacrificar o
+menor não reduz o máximo: qualquer vitória futura que ele pudesse obter pode
+ser preservada substituindo-o por um soldado mais forte, eventualmente
+deixando essa outra batalha sem vencedor.
+
+\subsection{Evidência empírica e lições aprendidas}
+
+As versões foram compiladas com \texttt{g++ -O2 -std=c++17}; as habilidades
+foram geradas com semente 2026 e as entradas foram repetidas cinco vezes,
+reportando-se a mediana. As habilidades de cada exército são distintas e
+aleatórias; foram usados tamanhos de $S=3$ a $S=10$. A Tabela~\ref{tab:2095-tempos}
+mostra os tempos locais por processo. O tamanho máximo é pequeno porque a
+solução ineficiente enumera permutações; não é uma avaliação de desempenho
+para os limites máximos do problema. As execuções foram realizadas em Linux
+(kernel 6.18.62, glibc 2.44); os dados completos estão em
+\texttt{parte1/experimentos/tempos\_parte1.json}.
+
+\begin{table}[htbp]
+\centering
+\caption{Tempos locais do problema 2095 em instâncias aleatórias.}
+\label{tab:2095-tempos}
+\small
+\begin{tabular}{rrrr}
+\toprule
+$S$ & Permutações (ms) & Guloso (ms) & Aceleração\\
+\midrule
+3 & 3.624 & 3.700 & 0.98$\times$\\
+4 & 3.763 & 3.614 & 1.04$\times$\\
+5 & 3.712 & 3.482 & 1.07$\times$\\
+6 & 3.815 & 3.759 & 1.01$\times$\\
+7 & 4.321 & 3.765 & 1.15$\times$\\
+8 & 3.916 & 3.522 & 1.11$\times$\\
+9 & 8.147 & 3.239 & 2.52$\times$\\
+10 & 49.286 & 3.811 & 12.93$\times$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.85\textwidth]{tempos-2095.pdf}
+\caption{Tempos locais das versões por permutação e gulosa do problema
+2095. Eixo vertical em escala logarítmica.}
+\label{fig:tempos-2095}
+\end{figure}
+
+Até $S=8$, os tempos ficaram próximos do custo de inicialização do processo.
+Em $S=10$, a enumeração já levou 49.286 ms, contra 3.811 ms da solução
+gulosa. Esse crescimento é compatível com $\mathcal{O}(S!\,S)$ frente a
+$\mathcal{O}(S\log S)$, mas as medições com $S\leq10$ são evidência local
+limitada, não extrapolação dos limites máximos. No juiz, que usa os limites
+reais do problema, a enumeração de permutações recebeu \emph{Time Limit
+Exceeded} (1,000~s) e a solução gulosa foi aceita em 0,055~s
+(Tabela~\ref{tab:beecrowd}).
+
+O exercício mostra que uma escolha gulosa precisa de uma justificativa de
+troca, não apenas de uma intuição. Também evidencia que a escolha da
+estrutura de dados é essencial para tornar eficiente a seleção do menor
+elemento que supera um limiar.
+
+\section{Problema 1034: Festival de Estátuas de Gelo}
+
+\subsection{Descrição e relação com troco mínimo}
+
+Há $N$ comprimentos disponíveis, cada um podendo ser usado ilimitadamente.
+Dado um comprimento alvo $M$, deseja-se usar a menor quantidade de blocos cuja
+soma seja exatamente $M$. A presença do comprimento $1$ garante que sempre
+há uma solução. Este é o problema clássico de troco mínimo com quantidade
+ilimitada de cada denominação.
+
+\subsection{Solução ineficiente: recursão sem memoização}
+
+A recursão tenta cada comprimento $a_i$ como próximo bloco e retorna um mais
+o mínimo das soluções para os valores restantes. O caso-base vale zero para
+alvo zero; valores negativos são inviáveis. Sem memoização, o mesmo valor
+restante pode ser recalculado por muitos caminhos diferentes. Uma forma de
+descrever a recorrência do custo é
+\[
+T(v)=\Theta(N)+\sum_{i=1}^{N}T(v-a_i),
+\]
+com custo constante nos casos-base $v\leq 0$. Se $a_{\min}$ é o menor
+comprimento positivo, a profundidade é no máximo
+$\lfloor M/a_{\min}\rfloor+1$ e a árvore tem ramificação de até $N$.
+Assim, para $N>1$, uma cota superior é
+$\mathcal{O}\!\left(N^{\lfloor M/a_{\min}\rfloor+1}\right)$: o tempo é
+exponencial no valor numérico de $M$ no pior caso, não
+$\mathcal{O}(NM)$. A pilha usa $\mathcal{O}(M/a_{\min})$ espaço.
+
+\subsection{Solução ótima para as instâncias: programação dinâmica}
+\label{sec:dp}
+
+Defina $dp[v]$ como o mínimo de blocos para formar exatamente $v$. Então
+$dp[0]=0$ e, para $v>0$,
+\[
+dp[v]=1+\min_{\substack{1\leq i\leq N\\a_i\leq v}}dp[v-a_i].
+\]
+Como todos os comprimentos são positivos, os estados menores que $v$ já
+foram calculados quando a tabela é preenchida em ordem crescente. A
+subestrutura ótima decorre do fato de que, se uma solução ótima de $v$ usa
+$a_i$, o restante $v-a_i$ também precisa estar representado com o mínimo de
+blocos; caso contrário, substituir essa parte reduziria a solução de $v$.
+
+A programação dinâmica bottom-up resolve cada estado uma vez e testa até
+$N$ transições. O tempo é $\mathcal{O}(NM)$ e o espaço é $\mathcal{O}(M)$.
+
+\paragraph{Ajustes de implementação.}
+A primeira versão submetida reservava uma tabela de $10^6$ posições e a
+reinicializava inteira a cada caso de teste, além de percorrer os estados
+no laço externo. Ela recebeu \emph{Time Limit Exceeded} no Beecrowd. A
+versão aceita faz quatro mudanças: (i) reinicializa apenas as posições
+$0,\ldots,M$; (ii) ordena os comprimentos e remove repetidos; (iii) percorre
+os comprimentos no laço externo e os valores no interno, o que dá a mesma
+recorrência com acesso sequencial à memória; e (iv) reduz o alvo usando o
+maior comprimento $a_{\max}$.
+
+\paragraph{Redução pelo maior comprimento.}
+Em uma solução ótima, há no máximo $a_{\max}-1$ blocos diferentes de
+$a_{\max}$. De fato, dados $a_{\max}$ desses blocos, as $a_{\max}+1$ somas
+prefixas (contando a vazia) têm dois valores iguais módulo $a_{\max}$; logo,
+algum subconjunto não vazio de $c$ blocos soma $q\,a_{\max}$, com $q<c$, pois
+cada bloco é menor que $a_{\max}$. Trocar esses $c$ blocos por $q$ blocos de
+$a_{\max}$ reduziria a contagem, contradizendo a otimalidade. Assim, os blocos
+não máximos somam menos que $a_{\max}^2$, e, se $M>a_{\max}^2$, toda solução
+ótima usa pelo menos $k=\lfloor (M-a_{\max}^2)/a_{\max}\rfloor$ blocos de
+$a_{\max}$. Portanto, $dp[M]=k+dp[M-k\,a_{\max}]$, e a tabela só precisa ir
+até $M'=M-k\,a_{\max}<a_{\max}^2+a_{\max}$. O tempo por caso passa a
+$\mathcal{O}(N\log N+N\cdot\min(M,a_{\max}^2+a_{\max}))$. Não isolamos qual
+das quatro mudanças foi decisiva para o \emph{Accepted}; o juiz informou
+0,000~s para a versão final.
+
+\subsection{Heurística gulosa e contraexemplos}
+\label{sec:gulosa}
+
+A heurística gulosa ordena os comprimentos em ordem decrescente e usa tantas
+unidades quanto possível do maior comprimento, repetindo com os menores.
+Essa escolha é rápida, mas não é ótima para sistemas de denominações
+arbitrários.
+
+Por exemplo, com $\{1,3,4\}$ e $M=6$, a heurística escolhe $4+1+1$ e usa três
+blocos, enquanto a solução ótima é $3+3$, com dois. Com $\{1,15,20\}$ e
+$M=30$, a heurística usa $20$ e dez blocos de $1$ (11 blocos no total), ao
+passo que a solução ótima é $15+15$. Logo, a estratégia gulosa não garante a
+otimalidade. Nos dados gerados, os três contraexemplos explícitos foram
+classificados como não ótimos; isso demonstra falhas nos casos apresentados,
+não uma taxa universal de falha. No Beecrowd, a heurística gulosa recebeu
+\emph{Wrong Answer (10\%)}: a diferença exibida pelo juiz mostra, por exemplo,
+resposta 6 onde o ótimo é 4, e 4594 onde o ótimo é 4580.
+
+\subsection{Lições aprendidas}
+
+A técnica correta não basta: a primeira DP tinha a complexidade
+$\mathcal{O}(NM)$ esperada e ainda assim excedeu o tempo, porque
+reinicializava $10^6$ posições em todos os casos de teste,
+independentemente de $M$. Custos de implementação que não aparecem na
+recorrência podem dominar quando há muitos casos. A propriedade de troca
+usada na redução por $a_{\max}$ também mostra que entender a estrutura das
+soluções ótimas, e não só a recorrência, permite cortar o espaço de estados.
+
+\section{NP-completude da versão de decisão}
+\label{sec:npc}
+
+\subsection{Definição}
+
+Considere a versão de decisão \textsc{Coin-Change-At-Most}: dada uma lista
+de denominações positivas $A=(a_1,\ldots,a_n)$, um alvo $M$ e um limite $K$,
+pergunta-se se existe uma combinação de no máximo $K$ moedas, com repetição
+permitida, cuja soma seja exatamente $M$. A otimalidade do problema de
+minimização é NP-difícil se essa pergunta de decisão é NP-completa.
+
+\subsection{Pertinência a NP}
+
+Um certificado pode fornecer as multiplicidades
+$x_1,\ldots,x_n$ em binário. Verificamos em tempo polinomial que
+$\sum_i x_i a_i=M$ e $\sum_i x_i\leq K$. Como as denominações são positivas,
+qualquer solução para alvo $M$ tem $x_i\leq M/a_i$; portanto cada
+multiplicidade tem $\mathcal{O}(\log M)$ bits. O certificado tem tamanho
+polinomial na entrada e a verificação usa operações aritméticas sobre
+números de tamanho polinomial. Logo, o problema pertence a NP.
+
+\subsection{Redução de \textsc{Subset Sum}}
+
+Reduzimos de \textsc{Subset Sum}, problema NP-completo: dada uma lista de
+inteiros positivos $b_1,\ldots,b_n$ e um alvo $T$, decidir se existe um
+subconjunto cuja soma seja $T$ \cite{karp,garey}. Assuma
+$0\leq T\leq\sum_i b_i$; casos fora desse intervalo podem ser decididos
+diretamente.
+
+Seja $B=n+1$ e escolha
+$Q>\max(T,n\max_i b_i)$. Para cada índice $i\in\{0,\ldots,n-1\}$, crie duas
+denominações:
+\[
+c_i^{\mathrm{pular}}=QB^i,\qquad
+c_i^{\mathrm{escolher}}=QB^i+b_{i+1}.
+\]
+Defina o alvo e o limite de moedas como
+\[
+M'=Q\sum_{i=0}^{n-1}B^i+T,\qquad K'=n.
+\]
+As moedas podem ser usadas ilimitadamente, como na definição do problema.
+
+\paragraph{Correção da redução.}
+Se houver um subconjunto de soma $T$, escolha, para cada índice, a moeda
+\emph{escolher} quando $b_{i+1}$ pertence ao subconjunto e a moeda
+\emph{pular} caso contrário. São exatamente $n$ moedas, e sua soma é $M'$.
+
+Reciprocamente, considere uma representação de $M'$ com no máximo $n$
+moedas. Em cada moeda, a parte adicional além de $QB^i$ é zero ou
+$b_{i+1}$. A soma de todas essas partes adicionais é menor que $Q$ pela
+escolha de $Q$. Também, cada coeficiente associado a $B^i$ é no máximo $n$
+e, portanto, menor que $B=n+1$. Não há transporte entre as posições da base
+$B$ nem da parte baixa para as posições codificadas por $Q$. Como a parte
+alta de $M'$ tem coeficiente um em cada posição $i$, a unicidade da
+representação em base $B$ força a escolha de exatamente uma moeda de cada
+índice. As moedas restantes têm adicionais cuja soma precisa ser $T$; os
+índices em que foi escolhida a denominação $c_i^{\mathrm{escolher}}$ formam,
+assim, um subconjunto de soma $T$.
+
+Os números construídos têm tamanho binário polinomial: $B^n$ usa
+$\mathcal{O}(n\log n)$ bits, e $Q$ também tem representação polinomial. A
+construção é polinomial e preserva as respostas sim/não. Portanto,
+\textsc{Coin-Change-At-Most} é NP-completo. A programação dinâmica
+$\mathcal{O}(NM)$ não contradiz esse resultado: é pseudopolinomial, pois
+depende do valor numérico de $M$, que pode ser exponencial em seu tamanho
+binário. Além disso, os limites específicos do Beecrowd restringem os
+valores de entrada; a prova é para a versão geral com números binários sem
+esses limites fixos.
+
+\section{Metodologia experimental}
+
+Os experimentos disponíveis comparam a recursão ingênua, a gulosa e a
+programação dinâmica do problema 1034. As três implementações foram
+compiladas com \texttt{g++ -O2 -std=c++17}. Foram usados três tempos por
+instância, reportando-se a mediana, timeout de cinco segundos e limite de
+execução da solução ingênua em $M\leq100$. Os dados foram executados em
+Linux (kernel 6.18.62, glibc 2.44), de acordo com os metadados armazenados
+nos arquivos de resultado.
+
+O conjunto gerado tem semente 42 e 139 instâncias: 36 com $\{1,2,3\}$ e $M$
+crescente de 5 a 40; 20 pequenas aleatórias; 80 maiores com
+$M\in\{1000,10000,100000,1000000\}$; e três contraexemplos. O conjunto
+uDebug tem 302 casos, obtidos da página de depuração indicada no enunciado
+\cite{udebug1034}. Os tempos medidos incluem inicialização do processo e
+leitura da entrada; particularmente nos casos rápidos, esse custo pode ser
+comparável ao tempo do algoritmo. Portanto, os valores servem como
+comparação do protocolo executado neste ambiente, não como benchmark isolado
+de instruções do algoritmo.
+
+\subsection{Resultados locais}
+
+A Tabela~\ref{tab:resultados} resume os dados locais. ``Pulada'' significa
+que a solução ingênua não foi executada por exceder o limite configurado de
+$M$, e não que tenha falhado. TLE significa timeout de cinco segundos do
+benchmark local, não resultado do juiz Beecrowd.
+
+\begin{table}[htbp]
+\centering
+\caption{Tempos e estados das execuções locais do problema 1034. Tempos em milissegundos.}
+\label{tab:resultados}
+\scriptsize
+\begin{tabular}{p{2.5cm}rrrrrr}
+\toprule
+Grupo & Casos & Ingênua & TLE & Puladas & Gulosa & DP\\
+\midrule
+Geradas/exponencial & 36 & 298.318 & 8 & 0 & 2.909 & 5.060\\
+Geradas/pequena & 20 & 3.092 & 0 & 0 & 2.907 & 6.447\\
+Geradas/grande & 80 & --- & 0 & 80 & 2.885 & 5.782\\
+Contraexemplos & 3 & 2.952 & 0 & 0 & 2.776 & 5.157\\
+uDebug & 302 & --- & 1 & 301 & 2.847 & 4.921\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+No grupo exponencial, a recursão terminou em 28 das 36 instâncias e excedeu
+o limite local em oito; a média de 298.318 ms considera somente as execuções
+concluídas. Os tempos da DP referem-se à versão final aceita no Beecrowd.
+
+\begin{table}[htbp]
+\centering
+\caption{Qualidade da resposta gulosa em relação à programação dinâmica.}
+\label{tab:qualidade-gulosa}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Grupo & Não ótima & Frequência & Maior excesso\\
+\midrule
+Geradas/exponencial & 0/36 & 0.0\% & 0\\
+Geradas/pequena & 2/20 & 10.0\% & 2\\
+Geradas/grande & 50/80 & 62.5\% & 56\\
+Contraexemplos & 3/3 & 100.0\% & 9\\
+uDebug & 188/302 & 62.3\% & 7\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+No uDebug, a heurística diferiu da resposta da DP em 188 de 302 casos
+(62.3\%), com excesso máximo de sete blocos. Nas instâncias grandes, 50 de
+80 respostas gulosas excederam o ótimo, com excesso máximo de 56. Em três
+contraexemplos construídos especificamente para evidenciar a falha, as três
+respostas foram não ótimas.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{tempos.pdf}
+\caption{Tempos médios locais por abordagem. Escala vertical logarítmica;
+casos não executados ou em timeout não entram na média.}
+\label{fig:tempos}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.9\textwidth]{gulosa-nao-otima.pdf}
+\caption{Frequência de respostas gulosas não ótimas nos grupos em que a
+resposta da DP foi calculada.}
+\label{fig:gulosa}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.9\textwidth]{crescimento-ingenua.pdf}
+\caption{Tempos locais para a família com denominações fixas
+$\{1,2,3\}$ e $M$ crescente. As cruzes indicam timeouts locais de cinco
+segundos.}
+\label{fig:crescimento}
+\end{figure}
+
+\subsection{Interpretação e limitações}
+
+Os resultados ilustram a explosão da árvore recursiva: apesar de $N=3$ ser
+fixo no grupo exponencial, aumentar $M$ leva a timeouts em parte dos casos.
+A DP concluiu as instâncias geradas e uDebug registradas; a heurística
+também terminou esses casos, mas a qualidade variou conforme a estrutura das
+denominações. O fato de DP aparecer mais lenta que gulosa nos tempos médios
+disponíveis não implica maior complexidade: a DP atualiza até $M$ estados,
+enquanto a gulosa executa poucas operações. O custo de iniciar um processo
+por instância afeta especialmente estes tempos curtos.
+
+O timeout local de cinco segundos é apenas a configuração do benchmark; os
+resultados do juiz estão na Tabela~\ref{tab:beecrowd}.
+
+\subsection{Reflexão integrada: TLE e intratabilidade}
+
+No Beecrowd, a recursão sem memoização recebeu \emph{Time Limit Exceeded}
+(3,000~s). Isso é coerente com a cota
+$\mathcal{O}(N^{\lfloor M/a_{\min}\rfloor+1})$: como o comprimento $1$ está
+sempre presente, a profundidade chega a $M$, e com $M$ na casa de $10^6$ a
+árvore é astronomicamente grande. Localmente, o mesmo comportamento apareceu
+já com $N=3$ e $M$ de poucas dezenas (Figura~\ref{fig:crescimento}).
+
+A heurística gulosa termina rápido, mas recebeu \emph{Wrong Answer}: troca
+corretude por tempo e, como mostram a Tabela~\ref{tab:qualidade-gulosa} e
+os contraexemplos, erra com frequência em sistemas arbitrários de
+denominações. A DP final foi aceita porque o problema do Beecrowd limita o valor
+numérico de $M$, e a DP é polinomial nesse valor. Isso não contradiz a
+NP-completude da Seção~\ref{sec:npc}: o tamanho da entrada é $\mathcal{O}(N\log M)$
+bits, e $\mathcal{O}(NM)$ é exponencial nesse tamanho. Se $M$ pudesse ter,
+por exemplo, 60 dígitos binários, a tabela teria cerca de $2^{60}$ posições
+e nenhuma das três abordagens seria viável; não se conhece algoritmo
+polinomial para a versão geral, e existir um implicaria $\mathrm{P}=\mathrm{NP}$.
+O TLE observado é, portanto, a manifestação prática da explosão
+combinatória da busca exaustiva, contornada aqui apenas porque os limites
+numéricos do juiz são pequenos.
+
+A primeira versão da DP também recebeu TLE, apesar da complexidade
+pseudopolinomial adequada, por reinicializar a tabela inteira em cada caso.
+Isso mostra que, sob limites pseudopolinomiais, constantes e custos
+proporcionais ao limite máximo, e não ao $M$ de cada caso, também decidem o
+resultado.
+
+\section{Resultados das submissões ao Beecrowd}
+
+\begin{table}[htbp]
+\centering
+\caption{Resultados das submissões ao Beecrowd (C++20, g++ 11.3.0, 01/12/2026).}
+\label{tab:beecrowd}
+\small
+\begin{tabular}{llllr}
+\toprule
+Problema & Solução & Submissão & Resposta & Tempo (s)\\
+\midrule
+1088 & Bubble Sort & 50567995 & Time limit exceeded & 3,000\\
+1088 & Merge Sort & 50567967 & Accepted & 0,300\\
+\midrule
+2095 & Permutações & 50567997 & Time limit exceeded & 1,000\\
+2095 & Guloso / multiset & 50567975 & Accepted & 0,055\\
+\midrule
+1034 & Recursão ingênua & 50567980 & Time limit exceeded & 3,000\\
+1034 & Gulosa & 50567987 & Wrong answer (10\%) & 0,000\\
+1034 & DP (1ª versão) & 50567982 & Time limit exceeded & 3,000\\
+1034 & DP (versão final) & 50568035 & Accepted & 0,000\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Em todos os problemas, a solução ineficiente excedeu o limite de tempo do
+juiz e a solução com a técnica de projeto foi aceita. Todas as submissões
+foram enviadas pela lista da disciplina no Beecrowd. No 1034, a heurística
+gulosa terminou dentro do tempo, mas com respostas erradas, confirmando a
+não otimalidade discutida na Seção~\ref{sec:gulosa}. A primeira versão da DP
+excedeu o tempo pelos motivos discutidos na Seção~\ref{sec:dp}.
+
+\section{Conclusão}
+
+Os três problemas mostram como reconhecer uma estrutura combinatória
+adequada muda a viabilidade das soluções. A contagem de inversões com Merge
+Sort substitui a simulação quadrática por divisão e conquista; a estratégia
+gulosa para Guerra evita enumerar permutações e encontra o menor vencedor
+disponível; e a programação dinâmica resolve o troco mínimo em tempo
+pseudopolinomial, enquanto a recursão sem memoização repete subproblemas.
+
+Os experimentos do problema 1034 confirmam que a heurística gulosa não é
+ótima para sistemas arbitrários e registram timeouts locais da recursão em
+instâncias crescentes. A versão de decisão geral do troco mínimo é
+NP-completa, embora o limite numérico do problema do Beecrowd permita o uso
+da DP pseudopolinomial. As medições locais de 1088 e 2095 mostram a
+separação crescente entre as abordagens nos tamanhos ensaiados, e as
+submissões ao Beecrowd confirmam a mesma separação nos limites reais: todas
+as soluções ineficientes receberam TLE e todas as otimizadas foram aceitas.
+No 1034, o juiz também evidenciou que a gulosa erra e que a DP precisa de
+uma implementação cuidadosa para caber no tempo.
+
+\bibliographystyle{sbc}
+\bibliography{referencias}
+
+\end{document}
