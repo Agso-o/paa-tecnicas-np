@@ -1,0 +1,6 @@
+conjunto,grupo,instancias,ingenua_ok,ingenua_tle,ingenua_puladas,ingenua_media_ms,gulosa_ok,gulosa_tle,gulosa_puladas,gulosa_media_ms,dp_ok,dp_tle,dp_puladas,dp_media_ms,gulosa_nao_otima,gulosa_nao_otima_pct,maior_excesso
+Geradas,exponencial,36,28,8,0,298.3179285714286,36,0,0,2.909388888888889,36,0,0,5.06,0,0.0,0
+Geradas,pequena,20,20,0,0,3.0922,20,0,0,2.907,20,0,0,6.446949999999999,2,10.0,2
+Geradas,grande,80,0,0,80,,80,0,0,2.884925,80,0,0,5.7822375,50,62.5,56
+Geradas,contraexemplo,3,3,0,0,2.952,3,0,0,2.776,3,0,0,5.157333333333333,3,100.0,9
+uDebug,udebug,302,0,1,301,,302,0,0,2.8469834437086092,302,0,0,4.920837748344371,188,62.25165562913907,7
