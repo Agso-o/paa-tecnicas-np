@@ -479,6 +479,8 @@ T(v)=\Theta(N)+\sum_{i=1}^{N}T(v-a_i),
 \]
 com custo constante nos casos-base $v\le 0$. Se $a_{\min}$ é o menor comprimento positivo, a profundidade é no máximo $\lfloor M/a_{\min}\rfloor+1$ e a árvore tem ramificação de até $N$. Assim, para $N>1$, uma cota superior é $O\big(N^{\lfloor M/a_{\min}\rfloor+1}\big)$: o tempo é exponencial no valor numérico de $M$ no pior caso, não $O(NM)$. A pilha usa $O(M/a_{\min})$ espaço.
 
+\paragraph{Estouro da pilha de recursão.} Além do tempo, a profundidade das chamadas foi um problema prático. Como o comprimento 1 está sempre presente, o caminho que retira um bloco de 1 por vez desce de $M$ até 0, e a pilha chega a ter $M+1$ quadros de \texttt{solve} ativos ao mesmo tempo. Com $M$ pequeno isso é irrelevante, mas, nas instâncias grandes (os limites do problema permitem $M$ da ordem de $10^6$), essa profundidade ultrapassa o tamanho padrão da pilha do processo (tipicamente 8\,MB no Linux), e o programa é encerrado com estouro de pilha (\emph{stack overflow}, sinalizado como falha de segmentação) antes mesmo de o tempo exponencial se manifestar por completo. Ou seja, a recursão ingênua falha nas instâncias grandes por dois motivos independentes: o número de chamadas é exponencial em $M$, e a profundidade de cada caminho é linear em $M$. Mesmo uma versão memorizada \emph{top-down}, que resolveria o primeiro problema, continuaria sujeita ao segundo, pois a cadeia $M\to M-1\to\cdots\to 0$ seria percorrida recursivamente da mesma forma. A limitação da versão ingênua a $M\le 100$ nos experimentos (Seção~\ref{sec:exp}) evita, além de tempos proibitivos, esse estouro de pilha.
+
 Para a família $\{1,2,3\}$, a implementação (\path{festival-de-estatuas-de-gelo-ineficiente.cpp}) chama \texttt{solve} para os três comprimentos mesmo quando o resultado fica negativo, e essas chamadas retornam de imediato. O número de chamadas obedece, então, a $C(v)=1+C(v-1)+C(v-2)+C(v-3)$ para $v>0$, com $C(v)=1$ para $v\le 0$, uma recorrência do tipo ``tribonacci'' que cresce aproximadamente como $1{,}839^{M}$. A Tabela~\ref{tab:chamadas} mostra os valores, que explicam os \emph{timeouts} locais da Figura~\ref{fig:t1034m}. Nos dados medidos, o tempo da recursão foi de 604\,ms em $M=29$ para 1\,114\,ms em $M=30$ (razão de 1,84) e chegou a 3\,789\,ms em $M=32$, cerca de 5,8\,ns por chamada. Mantido esse custo, $M=33$ exigiria cerca de 7\,s, acima do limite local de 5\,s, e de fato todas as instâncias com $M\ge 33$ excederam o tempo.
 
 \begin{table}[!htbp]
@@ -563,7 +565,7 @@ A Figura~\ref{fig:dag} mostra o efeito da memorização sobre a árvore da Figur
 \label{fig:dptab}
 \end{figure}
 
-A programação dinâmica \emph{bottom-up} resolve cada estado uma vez e testa até $N$ transições. O tempo é $O(NM)$ e o espaço é $O(M)$.
+A programação dinâmica \emph{bottom-up} resolve cada estado uma vez e testa até $N$ transições. O tempo é $O(NM)$ e o espaço é $O(M)$. Por ser iterativa, ela também elimina o estouro de pilha da recursão: a profundidade de chamadas é constante, e os $M+1$ estados ficam em um vetor alocado uma única vez, e não em quadros de pilha.
 
 \paragraph{Melhor e pior caso.} Na versão básica, o laço preenche todos os $M+1$ estados e, para cada um, testa todos os comprimentos $a_i\le v$; a quantidade de trabalho depende apenas de $N$ e $M$, não de quais são os comprimentos. Assim, o tempo é $\Theta(NM)$ no melhor e no pior caso, e o espaço é $\Theta(M)$. Na versão final, descrita a seguir, o tamanho efetivo da tabela passa a ser $M'=\min(M,\,a_{\max}^2+a_{\max})$: o pior caso é $O(N\log N+N\cdot\min(M,a_{\max}^2+a_{\max}))$, e o melhor caso ocorre quando $M$ é pequeno em relação a $a_{\max}$, mas também ali todos os $M'+1$ estados são visitados.
 
@@ -602,6 +604,9 @@ Por exemplo, com $\{1,3,4\}$ e $M=6$, a heurística escolhe $4+1+1$ e usa três 
 \paragraph{Melhor e pior caso.} A implementação (\path{festival-guloso.cpp}) ordena os comprimentos em ordem decrescente, em $\Theta(N\log N)$, e depois percorre cada um uma única vez, obtendo a quantidade de blocos por divisão inteira (\texttt{total += m / b; m \%= b;}) em $O(1)$. O tempo é $\Theta(N\log N)$ no melhor e no pior caso, e não depende de $M$; a rapidez, porém, não compensa a perda de corretude.
 
 \subsection{Lições aprendidas}
+
+A recursão ingênua mostrou que a complexidade de espaço também pode inviabilizar uma solução: com $M$ grande, a profundidade linear das chamadas estourou a pilha de recursão antes de qualquer limite de tempo. Converter a recorrência em uma tabela preenchida iterativamente resolveu simultaneamente o recálculo de subproblemas e o limite de profundidade.
+
 
 A técnica correta não basta: a primeira DP tinha a complexidade $O(NM)$ esperada e ainda assim excedeu o tempo, porque reinicializava $10^6$ posições em todos os casos de teste, independentemente de $M$. Custos de implementação que não aparecem na recorrência podem dominar quando há muitos casos. A propriedade de troca usada na redução por $a_{\max}$ também mostra que entender a estrutura das soluções ótimas, e não só a recorrência, permite cortar o espaço de estados.
 
