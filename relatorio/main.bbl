@@ -18,22 +18,20 @@
 \newblock \url{https://judge.beecrowd.com/pt/problems/view/2095}.
 \newblock Acesso em: 29 nov. 2026.
 
-\bibitem[Cormen et~al. 2009]{cormen}
+\bibitem[Cormen et~al. 2009]{cormen2009}
 Cormen, T.~H., Leiserson, C.~E., Rivest, R.~L., and Stein, C. (2009).
 \newblock {\em Introduction to Algorithms}.
 \newblock MIT Press, 3 edition.
 
-\bibitem[Garey and Johnson 1979]{garey}
+\bibitem[Garey and Johnson 1979]{garey1979}
 Garey, M.~R. and Johnson, D.~S. (1979).
-\newblock {\em Computers and Intractability: A Guide to the Theory of
-  NP-Completeness}.
+\newblock {\em Computers and Intractability: A Guide to the Theory of NP-Completeness}.
 \newblock W. H. Freeman.
 
-\bibitem[Karp 1972]{karp}
+\bibitem[Karp 1972]{karp1972}
 Karp, R.~M. (1972).
 \newblock Reducibility among combinatorial problems.
-\newblock In Miller, R.~E. and Thatcher, J.~W., editors, {\em Complexity of
-  Computer Computations}, pages 85--103. Plenum Press.
+\newblock In Miller, R.~E. and Thatcher, J.~W., editors, {\em Complexity of Computer Computations}, pages 85--103. Plenum Press.
 
 \bibitem[{uDebug} 2026]{udebug1034}
 {uDebug} (2026).
